@@ -1,0 +1,11 @@
+# Large / regenerable raw data (keep folder names via .gitkeep, ignore contents)
+data/pdfs/*
+!data/pdfs/.gitkeep
+data/raw/*
+!data/raw/.gitkeep
+
+# Python / environment / scratch
+venv/
+__pycache__/
+*.pyc
+diagnose_raw.html

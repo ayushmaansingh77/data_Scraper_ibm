@@ -1,0 +1,76 @@
+{
+  "scope": "all_label_modelling_eligible",
+  "tercile_q33": 0.062666,
+  "tercile_q67": 0.2105,
+  "tied_cutpoints": false,
+  "mine_year_distribution": {
+    "total_observations": 75,
+    "unique_mines": 51,
+    "observations_per_class": {
+      "High": 25,
+      "Medium": 25,
+      "Low": 25
+    },
+    "unique_mines_per_class": {
+      "High": 21,
+      "Medium": 22,
+      "Low": 20
+    },
+    "state_distribution_per_class": {
+      "High": {
+        "Jharkhand": 1,
+        "Karnataka": 0,
+        "Odisha": 24
+      },
+      "Medium": {
+        "Jharkhand": 0,
+        "Karnataka": 0,
+        "Odisha": 25
+      },
+      "Low": {
+        "Jharkhand": 0,
+        "Karnataka": 1,
+        "Odisha": 24
+      }
+    }
+  },
+  "modelling_eligible_subset_distribution": {
+    "total_observations": 40,
+    "unique_mines": 27,
+    "observations_per_class": {
+      "High": 15,
+      "Medium": 14,
+      "Low": 11
+    },
+    "unique_mines_per_class": {
+      "High": 12,
+      "Medium": 11,
+      "Low": 10
+    },
+    "state_distribution_per_class": {
+      "High": {
+        "Jharkhand": 1,
+        "Odisha": 14
+      },
+      "Medium": {
+        "Jharkhand": 0,
+        "Odisha": 14
+      },
+      "Low": {
+        "Jharkhand": 0,
+        "Odisha": 11
+      }
+    }
+  },
+  "exploratory_mine_level_mean": {
+    "q33": 0.075703,
+    "q67": 0.203705,
+    "tied_cutpoints": false,
+    "unique_mines_per_class": {
+      "High": 17,
+      "Low": 17,
+      "Medium": 17
+    }
+  },
+  "plot": "outputs\\eda\\07_tercile_class_distribution.png"
+}

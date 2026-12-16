@@ -1,0 +1,98 @@
+{
+  "structure": {
+    "total_observations": 220,
+    "unique_mines": 131,
+    "unique_mine_reporting_year": 220,
+    "unique_mine_data_fy": 220,
+    "duplicate_mine_reporting_year": 0,
+    "duplicate_mine_data_fy": 0,
+    "mines_with_multiple_years": 68,
+    "reporting_year_dist": {
+      "2022-23": 66,
+      "2023-24": 25,
+      "2024-25": 91,
+      "2025-26": 38
+    },
+    "data_fy_dist": {
+      "2020-21": 4,
+      "2021-22": 56,
+      "2022-23": 31,
+      "2023-24": 90,
+      "2024-25": 39
+    },
+    "state_dist": {
+      "Odisha": 145,
+      "Karnataka": 53,
+      "Jharkhand": 15,
+      "MISSING": 7
+    },
+    "region_office_dist": {
+      "Bhubaneswar": 152,
+      "Bengalore": 53,
+      "Ranchi": 15
+    }
+  },
+  "reject_share_validation_counts": {
+    "MISSING_ORIGINAL_LABEL": 89,
+    "VERIFIED": 75,
+    "MISSING_ROM": 21,
+    "INVALID_ROM": 19,
+    "MISSING_REJECT": 16
+  },
+  "quantity_validation_counts": {
+    "VERIFIED": 128,
+    "NOT_AVAILABLE": 37,
+    "PENDING": 28,
+    "EXCLUDED": 27
+  },
+  "fe_validation_counts": {
+    "NOT_AVAILABLE": 167,
+    "PENDING": 37,
+    "VERIFIED": 16
+  },
+  "fe_reproducibility": {
+    "weighted_fe_rows": 44,
+    "weighted_fe_reproduced": 44,
+    "weighted_fe_mismatch": 0,
+    "point_fe_rows": 14,
+    "fe_label_type_dist": {
+      "NONE": 167,
+      "WEIGHTED_CLASS_MEAN": 44,
+      "REJECT_POINT": 7,
+      "SUBGRADE_POINT": 2
+    }
+  },
+  "coordinate_validation_counts": {
+    "VERIFIED": 101,
+    "NOT_AVAILABLE": 96,
+    "PENDING": 23
+  },
+  "overall_audit_status_counts": {
+    "PENDING": 131,
+    "VERIFIED": 33,
+    "NOT_AVAILABLE": 29,
+    "EXCLUDED": 27
+  },
+  "identity": {
+    "duplicate_mine_ids_in_registry": 0,
+    "name_only_mines": 16,
+    "identity_review_rows": 32,
+    "issue_counts": {
+      "NAME_ONLY_NO_IBM_CODE": 16,
+      "SIMILAR_NAME_STEM_MULTIPLE_IDS": 10,
+      "NEARBY_MINE_LT_500M": 6
+    }
+  },
+  "label_eligible_obs": 75,
+  "label_eligible_mines": 51,
+  "modelling_eligible_obs": 40,
+  "modelling_eligible_mines": 27,
+  "plots": [
+    "outputs\\eda\\01_reject_share_distribution.png",
+    "outputs\\eda\\02_reject_share_by_state.png",
+    "outputs\\eda\\03_label_availability_by_year.png",
+    "outputs\\eda\\04_mine_coverage_funnel.png",
+    "outputs\\eda\\05_quantity_reconciliation.png",
+    "outputs\\eda\\06_spatial_distribution.png"
+  ]
+}

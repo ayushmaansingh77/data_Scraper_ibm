@@ -1,0 +1,139 @@
+mine_id,mine_name,ibm_mine_code,state,district,latitude,longitude,match_basis,needs_review,coord_source,lease_area_ha,pit_area_ha,feature_type
+M0001,Balaji,,,,,,name_only,YES,,,,
+M0002,Gua Durgaiburu,,,,,,name_only,YES,,,,
+M0003,Meghatuburu,,,,,,name_only,YES,,,,
+M0004,Noamundi,30BHR27024,,,22.144225,85.503042,ibm_code,NO,PDF_DMS,10600000.0,,PIT
+M0005,Vijay Ii,30JHK18015,,,,,ibm_code,NO,,5050.0,62.57,
+M0006,BADAMPAHAR,30ORI10021,Odisha,Mayurbhanj,22.066461,86.128489,ibm_code,NO,PDF_DMS,7.0,,DUMP
+M0007,GANDHMARDAN-A,30ORI08017,Odisha,Keonjhar,21.638184,85.499265,ibm_code,NO,PDF_UTM_45N,2392295.0,,PIT
+M0008,GHUSURIA,30ORI10013,Odisha,Mayurbhanj,,,ibm_code,NO,,,,
+M0009,GONUA,30ORI13069,Odisha,Sundargarh,21.920161,85.375619,ibm_code,NO,PDF_UTM_45N,88.516,,PIT
+M0010,GORUMAHISANI,30ORI10020,Odisha,Mayurbhanj,22.314367,86.275082,ibm_code,NO,PDF_UTM_45N,,,PIT
+M0011,JODA EAST,30ORI08027,Odisha,Keonjhar,,,ibm_code,NO,,478042.0,,
+M0012,JODA WEST,40ORI08019,Odisha,Keonjhar,,,ibm_code,NO,,1437.719,,
+M0013,JURURI,30ORI08122,Odisha,Keonjhar,21.95661,85.409364,ibm_code,NO,PDF_UTM_45N,2.0,,PIT
+M0014,KALTA,30ORI13006,Odisha,Sundargarh,21.967477,85.216092,ibm_code,NO,PDF_UTM_45N,45.0,,PIT
+M0015,KATAMATI,30ORI08035,Odisha,Keonjhar,,,ibm_code,NO,,,,
+M0016,KHANDBANDH,30ORI08036,Odisha,Keonjhar,21.946272,85.400378,ibm_code,NO,PDF_UTM_45N,2021.0,,PIT
+M0017,KJST,30ORI13005,Odisha,Sundargarh,21.852227,85.245709,ibm_code,NO,PDF_UTM_45N,188.268,32.267,PIT
+M0018,MAHAPARBAT,30ORI08087,Odisha,Sundargarh,21.88901,85.421148,ibm_code,NO,PDF_UTM_45N,1.0,11.39,PIT
+M0019,NAYAGARH,30ORI08115,Odisha,Sundargarh,21.86076,85.420477,ibm_code,NO,PDF_UTM_45N,24.57,5.41,PIT
+M0020,ORAGHAT,30ORI13016,Odisha,Sundargarh,21.925478,85.314304,ibm_code,NO,PDF_UTM_45N,2.0,56.968,PIT
+M0021,PATABEDA,30ORI13051,Odisha,Sundargarh,21.936846,85.373193,ibm_code,NO,PDF_UTM_45N,3.0,,PIT
+M0022,RAIKA,30ORI08045,Odisha,Keonjhar,,,ibm_code,NO,,,,
+M0023,ROIDA-C,30ORI08066,Odisha,Keonjhar,22.032646,85.400466,ibm_code,NO,PDF_UTM_45N,7.0,,PIT
+M0024,SANINDPUR,30ORI13023,Odisha,Sundargarh,21.931716,85.308201,ibm_code,NO,PDF_UTM_45N,9211752.0,84.65,PIT
+M0025,TALDIH,30ORI13053,Odisha,Sundargarh,21.909941,85.158256,ibm_code,NO,PDF_UTM_45N,,,PIT
+M0026,THAKURANI,30ORI08121,Odisha,Keonjhar,22.117143,85.438122,ibm_code,NO,PDF_UTM_45N,228.744,,PIT
+M0027,Gua,30BHR27010,,,,,ibm_code,NO,,1443.756,,
+M0028,Manoharpur Dhobil,30BHR27017,,,,,ibm_code,NO,,4.0,,
+M0029,Sukri,30JHK18003,,,,,ibm_code,NO,,,,
+M0030,Bhomman Iron Ore Mine Ml 0014,30KAR07035,,,14.211688,76.22657,ibm_code,NO,PDF_UTM_43N,1.0,,PIT
+M0031,D B Kere Sushelamma Fe Mn Ml 2626 2639,40KAR07023,,,,,ibm_code,NO,,1.0,,
+M0032,Devadari Iron Ore Mine Ml 006,30KAR03183,,,15.06387,76.580028,ibm_code,NO,PDF_UTM_43N,3.0,,PIT
+M0033,Dharmapura,30KAR03166,,,,,ibm_code,NO,,10.31,,
+M0034,Dharmapuri Ml2160,30KAR03104,,,,,ibm_code,NO,,18.46,,
+M0035,Donimalai Ml 2396,30KAR03011,,,15.070007,76.621,ibm_code,NO,PDF_UTM_43N,10.0,,UNKNOWN
+M0036,Iyligurunath Iron Ore Mine Ml 2593,30KAR03139,,,15.158805,76.441209,ibm_code,NO,PDF_UTM_43N,175.0,,PIT
+M0037,Janikunta Iron Ore Mine Ml 011,30KAR03191,,,15.112144,76.786326,ibm_code,NO,PDF_UTM_43N,7.0,,PIT
+M0038,John Iron Ore Mine,30KAR07015,,,14.22931,76.204719,ibm_code,NO,PDF_UTM_43N,2.0,20.74,UNKNOWN
+M0039,K K Kaval Fe Mine Ml 2583,30KAR07032,,,,,ibm_code,NO,,1.0,,
+M0040,Kumarswamy Ml 1111,30KAR03092,,,15.011562,76.583158,ibm_code,NO,PDF_UTM_43N,3.0,100.16,PIT
+M0041,Nandi Iron Ore Mine Ml 005,30KAR03182,,,15.014007,76.572063,ibm_code,NO,PDF_UTM_43N,2.0,,PIT
+M0042,Rama Ml 0009,30KAR03185,,,15.119891,76.469789,ibm_code,NO,PDF_UTM_43N,1.0,,PIT
+M0043,Ramanamalai Ml 2296 Fe Mine,30KAR03138,,,,,ibm_code,NO,,1.0,,
+M0044,Ramgad Fe Mine Ml 2547,30KAR03160,,,15.083772,76.494714,ibm_code,NO,PDF_UTM_43N,2600.0,14.45,PIT
+M0045,Tunga Iron Ore Mine Ml 004,30KAR03181,,,15.105518,76.632228,ibm_code,NO,PDF_UTM_43N,2.0,,PIT
+M0046,Bhadra Iron Ore Mine,30KAR03184,,,,,ibm_code,NO,,4.0,,
+M0047,Haddinapade Iron Ore Mine Ml No 2516,30KAR03156,,,,,ibm_code,NO,,5.0,22.97,
+M0048,Haraginadona Ml 2352,30KAR03133,,,15.139693,76.762832,ibm_code,NO,PDF_UTM_43N,6.0,,PIT
+M0049,Ramgad Manganese And Iron Ore Mine Ml No,40KAR03014,,,,,ibm_code,NO,,26.0,43.47,
+M0050,Sanjeevarayanakote Iron Ore Mine Ml 2289,30KAR03123,,,15.044742,76.927932,ibm_code,NO,PDF_UTM_43N,2.0,,PIT
+M0051,Adaghat Iron Ore Mine,30ORI13067,,,21.928002,85.31379,ibm_code,NO,PDF_UTM_45N,1.0,,PIT
+M0052,Bagiaburu,30ORI08001,,,,,ibm_code,NO,,,,
+M0053,Baitarani Iron Ore Mine,30ORI08002,,,,,ibm_code,NO,,65.397,,
+M0054,Balda Iron Ore Mines,30ORI08123,,,21.884175,85.401198,ibm_code,NO,PDF_UTM_45N,3.0,,PIT
+M0055,Banspani Iron Ore Mine 347 476Ha,30ORI08089,,,21.966813,85.415564,ibm_code,NO,PDF_UTM_45N,2.0,,PIT
+M0056,Barsua,30ORI13001,,,21.868338,85.152985,ibm_code,NO,PDF_UTM_45N,,,PIT
+M0057,Bhadrasahi,30ORI08083,,,,,ibm_code,NO,,45.0,,
+M0058,Bhanjapali Iron Ore Mines,30ORI13043,,,,,ibm_code,NO,,3.0,,
+M0059,Bolani Manganese Iron Ore Mines 6 9 Sq M,30ORI08114,,,22.123348,85.352701,ibm_code,NO,PDF_UTM_45N,9.0,,PIT
+M0060,Bolani Ores Mines 5 1 Sq Mile Lease,30ORI08013,,,,,ibm_code,NO,,7.0,,
+M0061,Daitari Iron Ore Mine,30ORI08015,,,21.108162,85.803548,ibm_code,NO,PDF_UTM_45N,2.0,,PIT
+M0062,Dalpahar Iron And Manganese Mines,30ORI08063,,,21.977464,85.393444,ibm_code,NO,PDF_UTM_45N,,,PIT
+M0063,Deojhar Iron Ore Mine,30ORI08069,,,,,ibm_code,NO,,3.0,,
+M0064,Dubna Sakradihi Iron Manganese Mine,40ORI08010,,,21.81417,85.69308,ibm_code,NO,PDF_UTM_45N,1332.019,,PIT
+M0065,Gandhamardan Iron Ore Mine Block A,30ORI08016,,,21.626401,85.498778,ibm_code,NO,PDF_UTM_45N,618.576,,PIT
+M0066,Ghorabhurani Sagasai Iron Ore Mine,30ORI13071,,,,,ibm_code,NO,,139.165,,
+M0067,Guali Iron Ore Mine,30ORI08126,,,21.997806,85.310951,ibm_code,NO,PDF_UTM_45N,1760.0,115.961,PIT
+M0068,Jajang Iron Ore Mine,30ORI08119,,,21.912895,85.425356,ibm_code,NO,PDF_UTM_45N,669.078,,PIT
+M0069,Jaribahal Iron Ore Mine,30ORI08120,,,21.915964,85.418566,ibm_code,NO,PDF_UTM_45N,3.0,,PIT
+M0070,Jilling Longalotta Iron Ore Mine,30ORI08125,,,,,ibm_code,NO,,456.01,,
+M0071,Kasia Iron Dolomite Mine,,,,,,name_only,YES,,,,
+M0072,Khandadhar Kurmitar,30ORI13009,,,21.74993,85.164509,ibm_code,NO,PDF_UTM_45N,3.0,,PIT
+M0073,Khandbandh,30ORI08113,,,21.960491,85.378598,ibm_code,NO,PDF_UTM_45N,35.774,,PIT
+M0074,Khonbondh,30ORI08059,,,,,ibm_code,NO,,395996.0,,
+M0075,Kolmong Manganese Iron Ore Block,40ORI13060,,,21.944607,85.308153,ibm_code,NO,PDF_UTM_45N,,57.916,PIT
+M0076,Maharajpur,,,,22.001557,86.117762,name_only,YES,PDF_UTM_45N,2.0,9.663,PIT
+M0077,Murgabeda Iron Ore Mines,30ORI08039,,,,,ibm_code,NO,,,13.081,
+M0078,Nadidih Iron Manganese Mine 117 206Ha,,,,,,name_only,YES,,,,
+M0079,Nadidih Iron Ore Mine 74 5Ha,,,,,,name_only,YES,,,,
+M0080,Naibega And Katupali,30ORI08106,,,,,ibm_code,NO,,47.219,,
+M0081,Nangalsila,30ORI10012,,,,,ibm_code,NO,,,,
+M0082,Narayanposhi,30ORI13068,,,,,ibm_code,NO,,,,
+M0083,Neelachal Iron Ore Mine,30ORI13070,,,21.851684,85.336127,ibm_code,NO,PDF_UTM_45N,,,PIT
+M0084,Nuagaon Iron Mn Ore Mines,,,,,,name_only,YES,,233.0,,
+M0085,Nuagaon Iron Ore Mine,30ORI08118,,,21.9801,85.299211,ibm_code,NO,PDF_UTM_45N,,153.901,DUMP
+M0086,Raikela And Tantra,30ORI13035,,,21.878822,85.178821,ibm_code,NO,PDF_UTM_45N,,,PIT
+M0087,Raikela,30ORI13019,,,21.88038,85.183339,ibm_code,NO,PDF_UTM_45N,45.932,,PIT
+M0088,Raikela,30ORI13034,,,21.87049,85.177572,ibm_code,NO,PDF_UTM_45N,4.0,34.823,DUMP
+M0089,Roida Ii,30ORI08124,,,22.042041,85.360474,ibm_code,NO,PDF_UTM_45N,74.702,37.421,PIT
+M0090,San Indipur Iron Ore Mine,30ORI13024,,,21.910717,85.314845,ibm_code,NO,PDF_UTM_45N,3.0,26.66,PIT
+M0091,Siljora Kalimati Iron And Manganese,40ORI08061,,,21.875912,85.380039,ibm_code,NO,PDF_UTM_45N,2.0,,PIT
+M0092,Sirkagutu,30ORI08117,,,21.793081,85.328681,ibm_code,NO,PDF_UTM_45N,,,PIT
+M0093,Tantra Iron Ore Mine,30ORI13025,,,21.883671,85.177153,ibm_code,NO,PDF_UTM_45N,72.56,9.903,PIT
+M0094,Tiringpahar Iron Ore Mine,40ORI08033,,,,,ibm_code,NO,,4.0,,
+M0095,Tiringpahar Iron Ore Mine 79 3Ha,30ORI08098,,,21.966081,85.377528,ibm_code,NO,PDF_UTM_45N,2429877.0,,PIT
+M0096,Toda Rf,,,,21.999049,85.230118,name_only,YES,PDF_UTM_45N,1.0,,PIT
+M0097,Trb Mine,30ORI13028,,,21.891536,85.17862,ibm_code,NO,PDF_UTM_45N,20352.0,,PIT
+M0098,Unchabali Iron Ore Mine,30ORI08100,,,21.867516,85.427083,ibm_code,NO,PDF_UTM_45N,4.0,,PIT
+M0099,Jhillingburu I Manganese Iron Ore Lease,40JHK18002,,,,,ibm_code,NO,,210.526,,
+M0100,Kiriburu Iron Ore Mines,30BHR27016,,,,,ibm_code,NO,,1.0,,
+M0101,Meghahatuburu Iron Ore Mine,30BHR27018,,,,,ibm_code,NO,,22.0,,
+M0102,Sosopi Iron Ore Mine,30JHK18012,,,,,ibm_code,NO,,,,
+M0103,Topailore Iron Ore Mine,30JHK18007,,,,,ibm_code,NO,,14.15,,
+M0104,Belkundi,30ORI08009,,,22.145388,85.396402,ibm_code,NO,PDF_UTM_45N,,,DUMP
+M0105,Chandiposhi,,,,,,name_only,YES,,,,
+M0106,Dalpahar,30ORI08104,,,,,ibm_code,NO,,3.0,,
+M0107,Jhumki Pathiriposhi West,,,,,,name_only,YES,,,,
+M0108,Orahuri Manganese And Iron Block,,,,,,name_only,YES,,,,
+M0109,Roida I,,,,22.030916,85.364434,name_only,YES,PDF_UTM_45N,0.0,,PIT
+M0110,A Narayan Iron Ore Mine.,30KAR07013,Karnataka,Chitradurga,,,ibm_code,NO,,,,
+M0111,Bahadurghatta ML,40KAR07044,Karnataka,Chitradurga,,,ibm_code,NO,,,,
+M0112,DHARMA IRON ORE MINE ML 013,30KAR03189,Karnataka,Ballari,,,ibm_code,NO,,7.0,,
+M0113,DHARMAPURA,30KAR03136,Karnataka,Bellari,15.068088,76.51278,ibm_code,NO,PDF_UTM_43N,2.0,,PIT
+M0114,Dindanahalli Iron Ore Min.,30KAR07034,Karnataka,Chitradurga,,,ibm_code,NO,,,,
+M0115,DONIMALAI IRON ORE ML 2552,30KAR03163,Karnataka,Bellari,,,ibm_code,NO,,6.0,,
+M0116,JAISINGPUR ML 0015,30KAR03190,Karnataka,Bellari,15.184102,76.470977,ibm_code,NO,PDF_UTM_43N,,,DUMP
+M0117,KARADIKOLLA IRON ORE MINE ML 010,30KAR03187,Karnataka,Ballari,15.17478,76.486548,ibm_code,NO,PDF_UTM_43N,24300.0,,PIT
+M0118,Karadikolla ML 2546,30KAR03110,Karnataka,Bellari,,,ibm_code,NO,,,,
+M0119,KARADIKOLLA SURESH ML 2502,30KAR03035,Karnataka,Bellari,15.22785,76.430088,ibm_code,NO,PDF_UTM_43N,,14.34,PIT
+M0120,NARAYANA IRON ORE MINE ML 0012,30KAR03188,Karnataka,Ballari,14.990052,76.659224,ibm_code,NO,PDF_UTM_43N,4977.0,,PIT
+M0121,Ramanadurga ML 2141,30KAR03101,Karnataka,Bellari,15.068941,76.504182,ibm_code,NO,PDF_UTM_43N,768.0,,PIT
+M0122,S.B. Halli Iron Ore Mine. ML No.2629.,30KAR03069,Karnataka,Bellari,15.017753,76.554394,ibm_code,NO,PDF_UTM_43N,,50.96,DUMP
+M0123,SANKALAPURAM IRON ORE MINE ML 2682,30KAR03065,Karnataka,Ballari,,,ibm_code,NO,,,,
+M0124,SM BLOCK ML 2505,30KAR03154,Karnataka,Ballari,14.992175,76.676581,ibm_code,NO,PDF_UTM_43N,,9.5,PIT
+M0125,THIMMAPANAGUDI IRON ORE MIE ML 2549,30KAR03125,Karnataka,Ballari,,,ibm_code,NO,,1.0,,
+M0126,THIMMAPANAGUDI IRON ORE MIE ML 2605,30KAR03103,Karnataka,Ballari,15.138111,76.536584,ibm_code,NO,PDF_UTM_43N,,49.2,DUMP
+M0127,VENKATAGIRI IRON ORE MINE ML 2551,30KAR03168,Karnataka,Ballari,,,ibm_code,NO,,2.0,,
+M0128,GHORABURHANI-SAGASAHI,,Odisha,Sundargarh,,,name_only,YES,,,,
+M0129,KASIA,,Odisha,Keonjhar,,,name_only,YES,,,78.042,
+M0131,MAHULSUKHA,40ORI13059,Odisha,Sundargarh,21.784263,85.138283,ibm_code,NO,PDF_UTM_45N,,,UNKNOWN
+M0132,Nadidih,30ORI13072,Odisha,Sundargarh,21.966194,85.265004,ibm_code,NO,PDF_UTM_45N,74.5,34.32,PIT
+M0133,NADIDIH,30ORI13073,Odisha,Sundargarh,21.961135,85.256352,ibm_code,NO,PDF_UTM_45N,117.206,,PIT
+M0134,NAIBAGA,,Odisha,Keonjhar,,,name_only,YES,,,,
+M0135,NUAGAON,30ORI13015,Odisha,Sundargarh,,,ibm_code,NO,,208.0,,
+M0136,PATABEDA,30ORI13054,Odisha,Sundargarh,21.931003,85.369591,ibm_code,NO,PDF_UTM_45N,14.0,,PIT
+M0137,PATABEDA,30ORI13017,Odisha,Sundargarh,21.933647,85.374837,ibm_code,NO,PDF_UTM_45N,55.0,,PIT
+M0138,RANTHA,30ORI13058,Odisha,Sundargarh,21.766706,85.143131,ibm_code,NO,PDF_UTM_45N,,,DUMP
+M0139,MAHAPARBAT,30ORI08110,Odisha,Keonjhar,21.886492,85.422259,ibm_code,NO,PDF_UTM_45N,,,DUMP

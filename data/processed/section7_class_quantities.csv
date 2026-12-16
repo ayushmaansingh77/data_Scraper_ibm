@@ -1,0 +1,395 @@
+report_id,page,class_lo,class_hi,qty_t,context,mine_id
+RPT_0006,5,45,55,565397.0,suitable for method of mining proposed in MP/SOM 1136640 MT 571243 MT 565397 MT ,M0006
+RPT_0006,5,45,55,985470.0," Fe Mechanized Not proposed Yes Yes Yes, suitable 1136630 MT 99740 MT 985470 MT ",M0006
+RPT_0006,14,45,55,1136630.0,. Within lease- 1200 nos. Outside lease- 300 nos. MR Quantity- 985470 MT Grade- ,M0006
+RPT_0008,15,51,55,1359847.79,ll. Tonne ROM - 0.00 Lumps - 0.00 Fines- (0-10mm Size) For (% of Fe content) a) ,M0007
+RPT_0008,15,55,58,15195.07,-10mm Size) For (% of Fe content) a) 51% to below 55% Fe- 1359847.790 Tonnes b) ,M0007
+RPT_0008,15,60,62,3367935.14,es b) 55% to below 58% Fe- 15195.07 Tonne c) 58% to below 60% Fe- 7.5 Tonnes d) ,M0007
+RPT_0008,15,62,65,3815.95,c) 58% to below 60% Fe- 7.5 Tonnes d) 60% to below 62% Fe- 3367935.14 Tonnes e) ,M0007
+RPT_0014,8,45,55,156310.0,er 9e Scrutiny of Annual return on mineral reject generation (Grade & quantity) ,M0013
+RPT_0021,19,62,65,5740.03,machineries Ex. Mine price :- CLO:- (a) Below 62% Fe (CLO any size) 4560.24 (b) ,M0020
+RPT_0021,19,55,58,3248.3,s) 0.000 Fines:- (a)45% to below 51% Fe 0.000 (b) 51% to below 55% Fe 0.000 (c) ,M0020
+RPT_0021,19,65,67,4950.0, 65%(10- 40 mm size CLO) 5965.84 (d) 62% to below 65% Fe (CLO others) 0.000 (e) ,M0020
+RPT_0021,19,65,67,6953.07,low 65% Fe (CLO others) 0.000 (e) 65% and above Fe(5-18mm size CLO) 4950.00 (g) ,M0020
+RPT_0021,19,58,62,4560.24,ets Scrutiny of Annual return on mining machineries Ex. Mine price :- CLO:- (a) ,M0020
+RPT_0022,5,45,55,287617.5,method adopted for segregating from ROM 2 1350960.00 mt 1063343.00mt 287617.5mt ,M0021
+RPT_0022,5,45,55,127630.0,.5mt 45% Fe to below 55% Fe Mechanized 2 1220000.00 mt 1092370.00mt 127630.00mt ,M0021
+RPT_0022,13,60,62,14043.07,d beneficiation issues 1350960 (ROM) Mechanical +55 to 65% Fe <55 % Fe NA Lumps ,M0021
+RPT_0022,13,62,65,120731.02,"echanical +55 to 65% Fe <55 % Fe NA Lumps 60% to below 62% Fe = 14043.070 mt. , ",M0021
+RPT_0022,13,51,55,127200.0,".070 mt. , 62% to below 65% Fe = 120731.020, 65% and above Fe = 35501.211 Fines ",M0021
+RPT_0022,13,55,58,167650.0,"120731.020, 65% and above Fe = 35501.211 Fines 51% to below 55% Fe = 127200.00, ",M0021
+RPT_0022,13,58,60,220900.0,"501.211 Fines 51% to below 55% Fe = 127200.00, 55% to below 58% Fe = 167650.00, ",M0021
+RPT_0022,13,60,62,53900.0,"% Fe = 127200.00, 55% to below 58% Fe = 167650.00, 58% to below 60% Fe= 220900, ",M0021
+RPT_0022,13,62,65,71740.0," 58% Fe = 167650.00, 58% to below 60% Fe= 220900, 60% to below 62% Fe=53900.00, ",M0021
+RPT_0022,13,62,65,180568.98,"900.00, 62% to below 65% Fe=71740.000 CLO Below 62% Fe (CLO any size)=92486.930,",M0021
+RPT_0022,13,65,67,35501.211,"A Lumps 60% to below 62% Fe = 14043.070 mt. , 62% to below 65% Fe = 120731.020, ",M0021
+RPT_0022,13,65,67,92578.789," Fe (CLO any size)=92486.930,62% to below 65% Fe (5-18 mm size CLO)=180568.980, ",M0021
+RPT_0022,13,58,62,92486.93,"60% Fe= 220900, 60% to below 62% Fe=53900.00, 62% to below 65% Fe=71740.000 CLO ",M0021
+RPT_0022,17,60,62,14043.07, stock at the end of the year is 84200 mt & the graded ore is as follows: Lumps ,M0021
+RPT_0022,17,62,65,120731.02," mt & the graded ore is as follows: Lumps 60% to below 62% Fe = 14043.070 mt. , ",M0021
+RPT_0022,17,51,55,127200.0,".070 mt. , 62% to below 65% Fe = 120731.020, 65% and above Fe = 35501.211 Fines ",M0021
+RPT_0022,17,55,58,167650.0,"120731.020, 65% and above Fe = 35501.211 Fines 51% to below 55% Fe = 127200.00, ",M0021
+RPT_0022,17,58,60,220900.0,"501.211 Fines 51% to below 55% Fe = 127200.00, 55% to below 58% Fe = 167650.00, ",M0021
+RPT_0022,17,60,62,53900.0,"% Fe = 127200.00, 55% to below 58% Fe = 167650.00, 58% to below 60% Fe= 220900, ",M0021
+RPT_0022,17,62,65,71740.0," 58% Fe = 167650.00, 58% to below 60% Fe= 220900, 60% to below 62% Fe=53900.00, ",M0021
+RPT_0022,17,62,65,180568.98,"900.00, 62% to below 65% Fe=71740.000 CLO Below 62% Fe (CLO any size)=92486.930,",M0021
+RPT_0022,17,65,67,35501.211,": Lumps 60% to below 62% Fe = 14043.070 mt. , 62% to below 65% Fe = 120731.020, ",M0021
+RPT_0022,17,65,67,92578.789," Fe (CLO any size)=92486.930,62% to below 65% Fe (5-18 mm size CLO)=180568.980, ",M0021
+RPT_0022,17,58,62,92486.93,"60% Fe= 220900, 60% to below 62% Fe=53900.00, 62% to below 65% Fe=71740.000 CLO ",M0021
+RPT_0025,5,45,58,788248.0,"ntity of sub grade mineral generation. 01 100,00,000MT 92,11,752 MT 7,88,248 MT ",M0024
+RPT_0025,13,62,65,932446.1,",88,248 MT (45-58% Fe) CLO:- (a) Below 62% Fe (CLO any size)- 508827.771 MT (b) ",M0024
+RPT_0025,13,51,55,5335.17,45084.980 MT (f) 65% and above Fe (10-40 mm size CLO)- 33468.050 MT Fines:- (b) ,M0024
+RPT_0025,13,55,58,1049136.586,0-40 mm size CLO)- 33468.050 MT Fines:- (b) 51% to below 55% Fe-5335.170 MT (c) ,M0024
+RPT_0025,13,58,60,8932.95,(b) 51% to below 55% Fe-5335.170 MT (c) 55% to below 58% Fe- 1049136.586 MT (d) ,M0024
+RPT_0025,13,60,62,2263576.089,(c) 55% to below 58% Fe- 1049136.586 MT (d) 58% to below 60% Fe- 8932.950MT (e) ,M0024
+RPT_0025,13,65,67,45084.98,- 40 mm size CLO)- 406290.527 MT (d) 62% to below 65% Fe (CLO others)-0.000 (e) ,M0024
+RPT_0025,13,65,67,33468.05,5% Fe (CLO others)-0.000 (e) 65% and above Fe(5-18mm size CLO)-45084.980 MT (f) ,M0024
+RPT_0025,13,58,62,508827.771,"rting within lease area 92,11,752 MT(+58% Fe) 7,88,248 MT (45-58% Fe) CLO:- (a) ",M0024
+RPT_0025,14,62,65,932446.1,58% Fe) Yes Mechanical CLO:- (a) Below 62% Fe (CLO any size)- 508827.771 MT (b) ,M0024
+RPT_0025,14,51,55,5335.17,45084.980 MT (f) 65% and above Fe (10-40 mm size CLO)- 33468.050 MT Fines:- (b) ,M0024
+RPT_0025,14,55,58,1049136.586,0-40 mm size CLO)- 33468.050 MT Fines:- (b) 51% to below 55% Fe-5335.170 MT (c) ,M0024
+RPT_0025,14,58,60,8932.95,(b) 51% to below 55% Fe-5335.170 MT (c) 55% to below 58% Fe- 1049136.586 MT (d) ,M0024
+RPT_0025,14,60,62,2263576.089,(c) 55% to below 58% Fe- 1049136.586 MT (d) 58% to below 60% Fe- 8932.950MT (e) ,M0024
+RPT_0025,14,65,67,45084.98,- 40 mm size CLO)- 406290.527 MT (d) 62% to below 65% Fe (CLO others)-0.000 (e) ,M0024
+RPT_0025,14,65,67,33468.05,5% Fe (CLO others)-0.000 (e) 65% and above Fe(5-18mm size CLO)-45084.980 MT (f) ,M0024
+RPT_0025,14,58,62,508827.771,"hanical 92,11,752 MT (+58% Fe) 7,88,248 MT (45-58% Fe) Yes Mechanical CLO:- (a) ",M0024
+RPT_0025,18,62,65,5926.66,ed assets Ex. Mine price :- CLO:- (a) Below 62% Fe (CLO any size) 5150.30MT (b) ,M0024
+RPT_0025,18,51,55,2788.97,LO)- 4952.02MT (e) 65% and above Fe (10- 40 mm size CLO) 5331.00 MT Fines:- (b) ,M0024
+RPT_0025,18,55,58,3191.46, (10- 40 mm size CLO) 5331.00 MT Fines:- (b) 51% to below 55% Fe 2788.97 MT (c) ,M0024
+RPT_0025,18,58,60,1563.57,nes:- (b) 51% to below 55% Fe 2788.97 MT (c) 55% to below 58% Fe 3191.46 MT (d) ,M0024
+RPT_0025,18,60,62,2998.12,97 MT (c) 55% to below 58% Fe 3191.46 MT (d) 58% to below 60% Fe 1563.57 MT (e) ,M0024
+RPT_0025,18,62,65,4058.16,46 MT (d) 58% to below 60% Fe 1563.57 MT (e) 60% to below 62% Fe 2998.12 MT (f) ,M0024
+RPT_0025,18,65,67,4952.02,8 mm size CLO) 5926.66MT (c) 62% to below 65%(10- 40 mm size CLO) 5530.13MT (d) ,M0024
+RPT_0025,18,65,67,5331.0,40 mm size CLO) 5530.13MT (d) 65% and above Fe(5- 18mm size CLO)- 4952.02MT (e) ,M0024
+RPT_0025,18,58,62,5150.3,tion cost Scrutiny of Annual return on fixed assets Ex. Mine price :- CLO:- (a) ,M0024
+RPT_0030,12,60,62,19762.05,al Return. ROM opening stock: 138156.270 T ROM closing Stock: 138156.270 T Lump ,M0028
+RPT_0030,12,62,65,109115.56,38156.270 T ROM closing Stock: 138156.270 T Lump 60% to below 62% Fe= 19762.050 ,M0028
+RPT_0030,12,60,62,19648.29,270 T Lump 60% to below 62% Fe= 19762.050 62% to below 65% Fe= 109115.560 Fines ,M0028
+RPT_0030,12,62,65,192656.39, 19762.050 62% to below 65% Fe= 109115.560 Fines 60% to below 62% Fe= 19648.290 ,M0028
+RPT_0031,12,60,62,19762.05,al Return. ROM opening stock: 138156.270 T ROM closing Stock: 138156.270 T Lump ,M0028
+RPT_0031,12,62,65,109115.56,38156.270 T ROM closing Stock: 138156.270 T Lump 60% to below 62% Fe= 19762.050 ,M0028
+RPT_0031,12,60,62,19648.29,270 T Lump 60% to below 62% Fe= 19762.050 62% to below 65% Fe= 109115.560 Fines ,M0028
+RPT_0031,12,62,65,192656.39, 19762.050 62% to below 65% Fe= 109115.560 Fines 60% to below 62% Fe= 19648.290 ,M0028
+RPT_0032,5,45,55,17074.0, declared. Quantity of sub grade mineral generation. 1 nos 748549 T 93% 51221 T ,M0029
+RPT_0033,5,45,55,17074.0, declared. Quantity of sub grade mineral generation. 1 nos 748549 T 93% 51221 T ,M0029
+RPT_0039,9,45,51,52845.52, return on ROM stock and/or graded ore ROM closing stock- Nil Grade wise stock- ,M0033
+RPT_0039,9,60,62,13200.0,M closing stock- Nil Grade wise stock- 45% to below 51% Fe (Lump)-52845.52tonne ,M0033
+RPT_0039,9,62,65,9700.0,% to below 51% Fe (Lump)-52845.52tonne 60% to below 62% Fe (Lump)-13200.00tonne ,M0033
+RPT_0039,9,58,60,4000.0,0% to below 62% Fe (Lump)-13200.00tonne 62% to below 65% Fe (Lump)-9700.00tonne ,M0033
+RPT_0039,9,60,62,14819.07,% to below 65% Fe (Lump)-9700.00tonne 58% to below 60% Fe (Fines)- 4000.00tonne ,M0033
+RPT_0039,9,62,65,22300.64,o below 60% Fe (Fines)- 4000.00tonne 60% to below 62% Fe (Fines)- 14819.07tonne ,M0033
+RPT_0040,9,62,65,17052.8, return on ROM stock and/or graded ore ROM closing stock- Nil Grade wise stock- ,M0034
+RPT_0040,9,62,65,38352.03,M closing stock- Nil Grade wise stock- 62% to below 65% Fe (Lump)-17052.80tonne ,M0034
+RPT_0042,25,55,58,5019.14,"n on sale value, Ex. Mine price & production cost Ex. Mine price: Rs/Ton, Lumps ",M0036
+RPT_0042,25,58,60,4570.74,"rice & production cost Ex. Mine price: Rs/Ton, Lumps 55-58 % Fe- 5019.14 Rs/ton ",M0036
+RPT_0042,25,60,62,4666.68,"Mine price: Rs/Ton, Lumps 55-58 % Fe- 5019.14 Rs/ton 58-60 % Fe- 4570.74 Rs/ton ",M0036
+RPT_0042,25,55,58,3926.07, Fe- 5019.14 Rs/ton 58-60 % Fe- 4570.74 Rs/ton 60-62 % Fe- 4666.68 Rs/ton Fines ,M0036
+RPT_0042,25,58,60,3705.86, Fe- 4570.74 Rs/ton 60-62 % Fe- 4666.68 Rs/ton Fines 55-58 % Fe- 3926.07 Rs/ton ,M0036
+RPT_0049,10,58,60,44000.0, tonnes Production: NIL Closing balance- 1575 (t) Production (in tonnes) Lumps: ,M0043
+RPT_0049,10,60,62,176000.0,n: NIL Closing balance- 1575 (t) Production (in tonnes) Lumps: 58-60% Fe- 44000 ,M0043
+RPT_0049,10,62,65,92000.0,ance- 1575 (t) Production (in tonnes) Lumps: 58-60% Fe- 44000 60-62% Fe- 176000 ,M0043
+RPT_0049,10,51,55,84000.0,in tonnes) Lumps: 58-60% Fe- 44000 60-62% Fe- 176000 62-65% Fe- 92000.00 Fines: ,M0043
+RPT_0049,10,55,58,224000.0, 58-60% Fe- 44000 60-62% Fe- 176000 62-65% Fe- 92000.00 Fines: 51-55% Fe- 84000 ,M0043
+RPT_0049,10,58,60,264000.0,0 60-62% Fe- 176000 62-65% Fe- 92000.00 Fines: 51-55% Fe- 84000 55-58%Fe-224000 ,M0043
+RPT_0049,10,60,62,116000.0,0 62-65% Fe- 92000.00 Fines: 51-55% Fe- 84000 55-58%Fe-224000 58-60% Fe- 264000 ,M0043
+RPT_0049,10,62,65,100000.0,0.00 Fines: 51-55% Fe- 84000 55-58%Fe-224000 58-60% Fe- 264000 60-62% Fe-116000 ,M0043
+RPT_0050,14,51,55,3060.0,"e & production cost Cost of Production =Rs.1964.63 /ton, Ex- mine price: Lumps: ",M0044
+RPT_0050,14,55,58,3933.0," Production =Rs.1964.63 /ton, Ex- mine price: Lumps: 51 to 55% Fe- 3060 Rs/ton. ",M0044
+RPT_0050,14,58,60,4302.0,"n, Ex- mine price: Lumps: 51 to 55% Fe- 3060 Rs/ton. 55 to 58% Fe- 3933 Rs/ton. ",M0044
+RPT_0050,14,60,62,4992.0,1 to 55% Fe- 3060 Rs/ton. 55 to 58% Fe- 3933 Rs/ton. 58 to 60% Fe- 4302 Rs/ton. ,M0044
+RPT_0050,14,51,55,1774.0,"% Fe- 3933 Rs/ton. 58 to 60% Fe- 4302 Rs/ton. 60 to 62% Fe: 4992 Rs/ton, Fines: ",M0044
+RPT_0050,14,55,58,2842.0," Fe- 4302 Rs/ton. 60 to 62% Fe: 4992 Rs/ton, Fines: 51 to 55% Fe – 1774 Rs/ton. ",M0044
+RPT_0050,14,58,60,3283.0,"e: 4992 Rs/ton, Fines: 51 to 55% Fe – 1774 Rs/ton. 55 to 58% Fe – 2842 Rs/ton., ",M0044
+RPT_0051,14,45,51,974.81,"n on sale value, Ex. Mine price & production cost Ex. Mine price: Rs/Ton, Lumps ",M0045
+RPT_0051,14,51,55,974.81,"price & production cost Ex. Mine price: Rs/Ton, Lumps 45-51 % Fe- 974.81 Rs/ton ",M0045
+RPT_0051,14,55,58,974.81,". Mine price: Rs/Ton, Lumps 45-51 % Fe- 974.81 Rs/ton 51-55 % Fe- 974.81 Rs/ton ",M0045
+RPT_0063,13,53,56,204810.0,"ect generation (Grade & quantity) 66000, 55% Fe Appears to be correct Tailing : ",M0056
+RPT_0064,5,58,60,103957.13,onnes 65% and above Fe- 72.715 tonnes Fines: 55% to below 58% Fe- 41.829 tonnes ,M0057
+RPT_0067,13,61,65,1888709.81, 55% 2.54 55%- below 58% 8299 58%- below 60% 5300 60%- below 62% 23514.416 62%- ,M0060
+RPT_0067,13,61,65,87565.09,0 60%- below 62% 23514.416 62%- below 65%Fe 1888709.81 CLO stock in tonnes 62%- ,M0060
+RPT_0067,14,61,65,568.25,60%- below 62% 300 62%- ,M0060
+RPT_0077,11,62,65,6513.98, 62% Fe 4966.36 62%- below 65 %Fe 5324.06 Ex-mine Price for CLO in Rs per tonne ,M0067
+RPT_0077,11,62,65,6533.94,5324.06 Ex-mine Price for CLO in Rs per tonne 62%-65% Fe (5-18 mm Size) 6513.98 ,M0067
+RPT_0077,11,61,65,191.16,and/or graded ore Fines closing stock in tonnes 60%- below 62% 301583.80 6 62%- ,M0067
+RPT_0077,11,61,65,446603.18,583.80 6 62%- below 65%Fe 191.160 65%Fe and above 3450 CLO stock in tonnes 62%- ,M0067
+RPT_0077,11,61,65,153701.96,and above 3450 CLO stock in tonnes 62%- below 65% Fe (5 18 mm) 446603.18 3 62%- ,M0067
+RPT_0077,11,58,62,4966.36,ne price & production cost Ex-mine Price of Iron ore Fines in Rs per tonne 60%- ,M0067
+RPT_0077,11,61,65,5324.06, Ex-mine Price of Iron ore Fines in Rs per tonne 60%- below 62% Fe 4966.36 62%- ,M0067
+RPT_0079,7,51,55,2358.481,%fe reported 9f Scrutiny of Annual return on ROM stock and/or graded ore Fines- ,M0017
+RPT_0079,7,58,60,935.468,n on ROM stock and/or graded ore Fines- 51-55fe-2358.481Mt 55-585fe-16244.503Mt ,M0017
+RPT_0079,7,60,62,29598.334, graded ore Fines- 51-55fe-2358.481Mt 55-585fe-16244.503Mt 58-60%fe -935.468 Mt ,M0017
+RPT_0079,7,62,65,1812.424,fe-2358.481Mt 55-585fe-16244.503Mt 58-60%fe -935.468 Mt 60-62%fe – 29598.334 Mt ,M0017
+RPT_0082,12,61,65,538175.0,"ck in tonnes 62%- below 65% 172,001 65% and above 3642 CLO stock in tonnes 62%- ",M0011
+RPT_0083,10,58,62,117111.31,% to below 60% Fe):10246.380 Tonnes Fines (60% to below 62% Fe):4000 Tonnes CLO ,M0013
+RPT_0084,10,58,62,117111.31,% to below 60% Fe):10246.380 Tonnes Fines (60% to below 62% Fe):4000 Tonnes CLO ,M0013
+RPT_0085,13,51,55,221310.0,correct. 9f Scrutiny of Annual return on ROM stock and/or graded ore Fines: (i) ,M0014
+RPT_0085,13,55,58,42000.0,l return on ROM stock and/or graded ore Fines: (i) 51% to 55% Fe- 221310 T (ii) ,M0014
+RPT_0085,13,58,60,192480.0,or graded ore Fines: (i) 51% to 55% Fe- 221310 T (ii) 55% to 58% Fe- 42000 (ii) ,M0014
+RPT_0085,13,60,62,356.695, Fe- 221310 T (ii) 55% to 58% Fe- 42000 (ii) 58% to below 60% Fe-192480 T (iii) ,M0014
+RPT_0085,13,62,65,145285.988,2000 (ii) 58% to below 60% Fe-192480 T (iii) 60% to below 62% Fe-356.695 T (iv) ,M0014
+RPT_0085,13,62,65,62564.305,) 65% Fe and above-139.920 T CLO: (i) Below 62% Fe (CLO any size)- 19.857 T (ii),M0014
+RPT_0085,13,65,67,1197.27,Below 62% Fe (CLO any size)- 19.857 T (ii)62% to below 65% Fe-62564.305 T (iii) ,M0014
+RPT_0087,12,62,65,5923.1,in Rs per tonne 60%- below 62% Fe 4302.17 Ex-mine Price for CLO in Rs per tonne ,M0072
+RPT_0087,12,51,55,100000.0, As on 31.03.2024 tonnes Stock Iron ROM: NIL Lumps closing stock in tonnes 51%- ,M0072
+RPT_0087,12,51,55,288947.0,"g stock in tonnes 51%- below 55 % Fe 100,000 Fines closing stock in tonnes 51%- ",M0072
+RPT_0087,12,54,58,22663.0,"w 55 % Fe 100,000 Fines closing stock in tonnes 51%- below 55 % Fe 288,947 55%- ",M0072
+RPT_0087,12,56,60,86295.0,"closing stock in tonnes 51%- below 55 % Fe 288,947 55%- below 58%Fe 22,663 58%- ",M0072
+RPT_0087,12,61,65,6814.0,"7 55%- below 58%Fe 22,663 58%- below 60%Fe 86,295 60%- below 62% 1,379,792 62%- ",M0072
+RPT_0087,12,58,62,16376.0,"low 62% 1,379,792 62%- below 65%Fe 6814 65%Fe and above NIL CLO stock in tonnes ",M0072
+RPT_0087,12,61,65,229243.0,"814 65%Fe and above NIL CLO stock in tonnes below 62% Fe (any size) 16,376 62%- ",M0072
+RPT_0087,12,58,62,4302.17, per tonne; Ex-mine price: Ex-mine Price of Iron ore Fines in Rs per tonne 60%- ,M0072
+RPT_0088,6,62,65,102.656,.760 65% and above- 10.600 CLO stock in tonnes <62% Fe (clo any size)- 1463.866 ,M0073
+RPT_0093,9,58,60,12038.07, ROM Closing stock-98210 Fines 51-below 55%Fe-41026.98 55-below 58%Fe-17992.953 ,M0077
+RPT_0093,9,60,62,23227.19,nes 51-below 55%Fe-41026.98 55-below 58%Fe-17992.953 58 to below 60%Fe-12038.07 ,M0077
+RPT_0093,9,62,65,552.503,5-below 58%Fe-17992.953 58 to below 60%Fe-12038.07 60 to below 62 % Fe-23227.19 ,M0077
+RPT_0093,9,62,65,191.02, % Fe-23227.19 62 to below 65%Fe-552.503 CLO: Below 62% Fe(any size)- 113702.06 ,M0077
+RPT_0093,9,62,65,1532.69,52.503 CLO: Below 62% Fe(any size)- 113702.06 62 to below 65% Fe(5-18mm)-191.02 ,M0077
+RPT_0093,9,51,55,41026.98,f Annual return on ROM stock and/or graded ore ROM Closing stock-98210 Fines 51-,M0077
+RPT_0093,9,54,58,17992.953,tock and/or graded ore ROM Closing stock-98210 Fines 51-below 55%Fe-41026.98 55-,M0077
+RPT_0093,9,58,62,113702.06,elow 60%Fe-12038.07 60 to below 62 % Fe-23227.19 62 to below 65%Fe-552.503 CLO: ,M0077
+RPT_0098,14,62,65,184392.0,Fe (5- 18 mm) ,M0082
+RPT_0099,9,51,55,1475.0,"ny of Annual return on mineral reject generation (Grade & quantity) 13975.00MT, ",M0019
+RPT_0099,10,51,55,3504.92,"OM -299065.00MT, ROM produced- 243400.00MT, Closing stock- 1400.00MT FINES:- 1. ",M0019
+RPT_0099,10,55,58,7461.715,"00.00MT, Closing stock- 1400.00MT FINES:- 1. 51%Fe to below 55%Fe-3504.920MT 2. ",M0019
+RPT_0099,10,58,60,15913.34,INES:- 1. 51%Fe to below 55%Fe-3504.920MT 2. 55%Fe to below 58%Fe-7461.715MT 3. ,M0019
+RPT_0099,10,60,62,6122.12,920MT 2. 55%Fe to below 58%Fe-7461.715MT 3. 58%Fe to below 60%Fe-15913.340MT 4. ,M0019
+RPT_0099,10,62,65,4790.34,715MT 3. 58%Fe to below 60%Fe-15913.340MT 4. 60%Fe to below 62%Fe-6122.120MT 5. ,M0019
+RPT_0099,10,62,65,6584.42, 62%Fe to below 65%Fe-4790.34MT CLO:- 6. Below 62%Fe CLO any size-5912.810MT 7. ,M0019
+RPT_0099,13,51,55,2651.0,"STEELS AND POWER LTD - 2800.710MT, Rs. 1,96,04,970.00 Ex mine price- FINES:- 1. ",M0019
+RPT_0099,13,55,58,3533.64,"T, Rs. 1,96,04,970.00 Ex mine price- FINES:- 1. 51%Fe to below 55%Fe-2651.00 2. ",M0019
+RPT_0099,13,58,60,3707.73,ice- FINES:- 1. 51%Fe to below 55%Fe-2651.00 2. 55%Fe to below 58%Fe-3533.64 3. ,M0019
+RPT_0099,13,60,62,4068.93,5%Fe-2651.00 2. 55%Fe to below 58%Fe-3533.64 3. 58%Fe to below 60%Fe-3707.73 4. ,M0019
+RPT_0099,13,62,65,4436.99,8%Fe-3533.64 3. 58%Fe to below 60%Fe-3707.73 4. 60%Fe to below 62%Fe-4068.93 5. ,M0019
+RPT_0099,13,62,65,7432.85,93 5. 62%Fe to below 65%Fe-4436.99 CLO:- 6. Below 62%Fe CLO any size-7158.85 7. ,M0019
+RPT_0103,12,62,65,5964.04,uction cost Ex. Mine price :- CLO:- (a) Below 62% Fe (CLO any size) 4218.23 (b) ,M0020
+RPT_0103,12,58,62,4218.23,"urn on sale value, Ex. Mine price & production cost Ex. Mine price :- CLO:- (a) ",M0020
+RPT_0103,13,55,58,4529.51,s) 0.000 Fines:- (a)45% to below 51% Fe 0.000 (b) 51% to below 55% Fe 0.000 (c) ,M0020
+RPT_0103,13,60,62,3929.86, 55% Fe 0.000 (c) 55% to below 58% Fe 4529.51 (d) 58% to below 60% Fe 0.000 (e) ,M0020
+RPT_0103,13,62,65,4631.54,8% Fe 4529.51 (d) 58% to below 60% Fe 0.000 (e) 60% to below 62% Fe 3929.86 (f) ,M0020
+RPT_0103,13,65,67,4417.3,0% Fe 0.000 (e) 60% to below 62% Fe 3929.86 (f) 62% to below 65% Fe 4631.54 (g) ,M0020
+RPT_0104,10,51,55,366.87, the year is 186500mt & the closing stock of graded ore is as follows: 1. Fines ,M0021
+RPT_0104,10,55,58,48194.384,g stock of graded ore is as follows: 1. Fines 51% to below 55% Fe=366.870 mt 2. ,M0021
+RPT_0104,10,58,60,17812.67, 1. Fines 51% to below 55% Fe=366.870 mt 2. 55% to below 58% Fe =48194.384mt 3. ,M0021
+RPT_0104,10,60,62,8240.25,0 mt 2. 55% to below 58% Fe =48194.384mt 3. 58% to below 60% Fe=17812.670 mt 4. ,M0021
+RPT_0104,10,62,65,25794.461,384mt 3. 58% to below 60% Fe=17812.670 mt 4. 60% to below 62% Fe=8240.250 mt 5. ,M0021
+RPT_0104,10,62,65,16309.2, to below 65% Fe=25794.461mt 6. CLO 60% to below 62% (CLO 10- 40mm)= 0.00 mt 7. ,M0021
+RPT_0104,10,65,67,3313.459,LO 10- 40mm)= 0.00 mt 7. 62% to below 65%Fe (5-18 mm size CLO)= 16309.200 mt 8. ,M0021
+RPT_0104,11,62,65,6896.49,98.47 Fines-65% and above - Rs.0.00 CLO Below 62% Fe (CLO any size)- Rs.5647.87 ,M0021
+RPT_0104,11,65,67,7210.06,to below 65% Fe (10- 40mm size CLO)-0.00 62% to below 65% Fe ( CLO others)-0.00 ,M0021
+RPT_0105,11,45,51,197150.0,o be correct 9f Scrutiny of Annual return on ROM stock and/or graded ore Fines: ,M0086
+RPT_0105,11,51,55,516000.0,tiny of Annual return on ROM stock and/or graded ore Fines: 45-51% Fe-197150 MT ,M0086
+RPT_0105,11,55,58,757100.0,"OM stock and/or graded ore Fines: 45-51% Fe-197150 MT 51-55% Fe- 5,16,000.00 MT ",M0086
+RPT_0105,11,58,60,72298.39," Fines: 45-51% Fe-197150 MT 51-55% Fe- 5,16,000.00 MT 55-58% Fe- 7,57,100.00 MT ",M0086
+RPT_0105,11,60,62,95104.97,"MT 51-55% Fe- 5,16,000.00 MT 55-58% Fe- 7,57,100.00 MT 58-60% Fe- 72,298.390 MT ",M0086
+RPT_0105,11,62,65,3119.587," MT 55-58% Fe- 7,57,100.00 MT 58-60% Fe- 72,298.390 MT 60-62% Fe- 95,104.970 MT ",M0086
+RPT_0105,11,62,65,8893.79,"1.400 MT CLO: -62% Fe Any Size - 7,49,828.598 MT 62-65%(5-18) Fe- 13,008.265 MT ",M0086
+RPT_0108,13,47,51,65984.0,s 62%- below 65 % Fe Nil 65%Fe and above Nil Fines closing stock in tonnes 45%- ,M0023
+RPT_0108,13,51,55,78062.52,65%Fe and above Nil Fines closing stock in tonnes 45%- below 51 % Fe 65984 51%- ,M0023
+RPT_0108,13,54,58,137562.17,closing stock in tonnes 45%- below 51 % Fe 65984 51%- below 55%Fe 78062.52 55%- ,M0023
+RPT_0108,13,56,60,4578.156,- below 51 % Fe 65984 51%- below 55%Fe 78062.52 55%- below 58%Fe 137562.17 58%- ,M0023
+RPT_0108,14,62,65,7270.09,e 3677.04 Ex-mine Price for CLO in Rs per tonne below 62% Fe (any size) 6300.16 ,M0023
+RPT_0108,14,61,65,160.38,Fe (any size) 62%- ,M0023
+RPT_0108,14,56,60,3677.04,istant Controller of Mines Ex-mine Price of Iron ore Fines in Rs per tonne 58%- ,M0023
+RPT_0108,14,58,62,6300.16,in Rs per tonne 58%- below 60% Fe 3677.04 Ex-mine Price for CLO in Rs per tonne ,M0023
+RPT_0109,12,61,65,440.0,1.03.2023 tonnes Stock Iron ROM: 2559 tonnes Lumps closing stock in tonnes 62%- ,M0023
+RPT_0109,12,47,51,20834.0,es 62%- below 65 % Fe 440 65%Fe and above 49 Fines closing stock in tonnes 45%- ,M0023
+RPT_0109,12,51,55,72962.0,"65%Fe and above 49 Fines closing stock in tonnes 45%- below 51 % Fe 20,834 51%- ",M0023
+RPT_0109,12,54,58,137562.0," closing stock in tonnes 45%- below 51 % Fe 20,834 51%- below 55%Fe 72,962 55%- ",M0023
+RPT_0109,12,56,60,40755.0,"5%- below 51 % Fe 20,834 51%- below 55%Fe 72,962 55%- below 58%Fe 1,37,562 58%- ",M0023
+RPT_0109,13,62,65,7379.91,e 2780.58 Ex-mine Price for CLO in Rs per tonne below 62% Fe (any size) 7653.43 ,M0023
+RPT_0109,13,61,65,3969.0,Fe (any size) 62%- ,M0023
+RPT_0109,13,56,60,2780.58, per tonne; Ex-mine price: Ex-mine Price of Iron ore Fines in Rs per tonne 58%- ,M0023
+RPT_0109,13,58,62,7653.43,in Rs per tonne 58%- below 60% Fe 2780.58 Ex-mine Price for CLO in Rs per tonne ,M0023
+RPT_0113,8,62,65,400840.3,ow 51% Fe ROM-5.000 MT CLO:- (a) Below 62% Fe (CLO any size)- 906588.530 MT (b) ,M0024
+RPT_0113,8,55,58,2408720.97,(10- 40 mm size CLO)- 55894.160 MT Fines:- (b) 51% to below 55% Fe- 0.000MT (c) ,M0024
+RPT_0113,8,60,62,4379407.0,MT (c) 55% to below 58% Fe- 2408720.970 MT (d) 58% to below 60% Fe- 0.000MT (e) ,M0024
+RPT_0113,8,62,65,2485358.652, MT (d) 58% to below 60% Fe- 0.000MT (e) 60% to below 62% Fe 4379407.352M T (f) ,M0024
+RPT_0113,8,65,67,42224.78, 40 mm size CLO)- 229250.714 MT (d) 62% to below 65% Fe (CLO others)- 0.000 (e) ,M0024
+RPT_0113,8,65,67,55894.16,65% Fe (CLO others)- 0.000 (e) 65% and above Fe(5- 18mm size CLO)- 42224.780 MT ,M0024
+RPT_0113,8,58,62,906588.53, Fe) 1500000.00 MT (+58% Fe) ROM (a) 45% to below 51% Fe ROM-5.000 MT CLO:- (a) ,M0024
+RPT_0113,9,62,65,280.68,1500000.00 MT (+58% Fe) CLO:- (a) Below 62% Fe (CLO any size) - 68193.981MT (b) ,M0024
+RPT_0113,9,55,58,2981.283,LO)- 1087.170MT (e) 65% and above Fe (10- 40 mm size CLO)- 38.850MT Fines:- (a) ,M0024
+RPT_0113,9,62,65,160.016,ines:- (a) 55% to below 58% Fe- 2981.283MT (d) 60% to below 62% Fe- 2.433MT (f) ,M0024
+RPT_0113,9,65,67,1087.17, mm size CLO) 280.680MT (c) 62% to below 65%(10- 40 mm size CLO)- 184.356MT (d) ,M0024
+RPT_0113,9,65,67,719.99,1.283MT (d) 60% to below 62% Fe- 2.433MT (f) 62% to below 65% Fe- 160.016MT (g) ,M0024
+RPT_0113,9,58,62,68193.981,00.00 MT(+58% Fe) 252000.00 MT MT (45-58% Fe) 1500000.00 MT (+58% Fe) CLO:- (a) ,M0024
+RPT_0113,11,62,65,6039.53,st Ex. Mine price :- CLO:- (a) Below 62% Fe (CLO any size) 4861.96 -Tonne ₹ (b) ,M0024
+RPT_0113,11,55,58,4591.92, size CLO) 6046.87 -Tonne ₹ Fines:- (b) 51% to below 55% Fe -0.00 - ₹ Tonne (c) ,M0024
+RPT_0113,11,60,62,3668.49,% to below 58% Fe -4591.92 -Tonne ₹ (d) 58% to below 60% Fe -0.00 - ₹ Tonne (e) ,M0024
+RPT_0113,11,62,65,4300.15, to below 60% Fe -0.00 - ₹ Tonne (e) 60% to below 62% Fe - 3668.49 -Tonne ₹ (f) ,M0024
+RPT_0113,11,65,67,6210.56,) 6039.53 -Tonne ₹ (c) 62% to below 65%(10-40 mm size CLO) 6024.89 -Tonne ₹ (d) ,M0024
+RPT_0113,11,65,67,6046.87,) 6024.89 -Tonne ₹ (d) 65% and above Fe(5- 18mm size CLO)- 6210.56 - ₹ Tonne (e),M0024
+RPT_0113,11,65,67,4412.69,to below 62% Fe - 3668.49 -Tonne ₹ (f) 62% to below 65% Fe 4300.15 -Tonne ₹ (g) ,M0024
+RPT_0113,11,58,62,4861.96,"urn on sale value, Ex. Mine price & production cost Ex. Mine price :- CLO:- (a) ",M0024
+RPT_0116,12,45,51,4889.0," As on 31.03.2024 Stock Iron ROM: 7,25,493 tonnes Fines closing stock in tonnes ",M0092
+RPT_0116,12,51,55,14703.0," 7,25,493 tonnes Fines closing stock in tonnes 45 % to below 51 % Fe 4,889 51%- ",M0092
+RPT_0116,12,54,58,2117.0,"sing stock in tonnes 45 % to below 51 % Fe 4,889 51%- below 55 % Fe 14,703 55%- ",M0092
+RPT_0116,12,56,60,3939.0," % to below 51 % Fe 4,889 51%- below 55 % Fe 14,703 55%- below 58%Fe 2,117 58%- ",M0092
+RPT_0116,12,61,65,2412.0," 14,703 55%- below 58%Fe 2,117 58%- below 60%Fe 3,939 60%- below 62% 8,005 62%- ",M0092
+RPT_0116,13,45,51,2221.0,47.58 per tonne; Ex-mine price: Ex-mine Price of Iron ore Fines in Rs per tonne ,M0092
+RPT_0116,13,58,62,3752.0,,M0092
+RPT_0116,13,51,55,2121.0,Ex-mine Price of Iron ore Fines in Rs per tonne 45 % to below 51 % Fe 2221 51%- ,M0092
+RPT_0116,13,54,58,2818.0,e Fines in Rs per tonne 45 % to below 51 % Fe 2221 51%- below 55 % Fe 2121 55%- ,M0092
+RPT_0116,13,56,60,3817.0,e 45 % to below 51 % Fe 2221 51%- below 55 % Fe 2121 55%- below 58%Fe 2818 58%- ,M0092
+RPT_0116,13,58,62,1615.0,58%- below 60%Fe 3817 60%- below 62% 3200 Ex-mine Price for CLO in Rs per tonne ,M0092
+RPT_0117,11,58,60,20674.889, correct 9f Scrutiny of Annual return on ROM stock and/or graded ore Fines: (i) ,M0025
+RPT_0117,11,60,62,27211.333,on ROM stock and/or graded ore Fines: (i) 58% to below 60% Fe- 20674.889 T (ii) ,M0025
+RPT_0117,11,62,65,38658.02,i) 58% to below 60% Fe- 20674.889 T (ii) 60% to below 62% Fe- 27211.333 T (iii) ,M0025
+RPT_0117,11,58,62,36238.917,0% to below 62% Fe- 27211.333 T (iii) 62% to below 65% Fe- 38658.020 T CLO: (i) ,M0025
+RPT_0118,11,51,55,4022.69, and/or graded ore Fines closing stock in tonnes 45%- below 51%F e 6861.14 51%- ,M0093
+RPT_0118,12,51,55,4939.22,e Lumps stock in tonnes 51%- ,M0093
+RPT_0118,12,61,65,1843.2,e Lumps stock in tonnes 51%- below 55% Fe 4939.22 0 CLO stock in tonnes 62%- ,M0093
+RPT_0118,12,61,65,3156.4,ow 55% Fe 4939.22 0 CLO stock in tonnes 62%- below 65% Fe (5 18 mm) 1843.2 62%- ,M0093
+RPT_0118,12,47,51,890.06,ne price & production cost Ex-mine Price of Iron ore Fines in Rs per tonne 45%- ,M0093
+RPT_0118,12,51,55,1412.9,st Ex-mine Price of Iron ore Fines in Rs per tonne 45%- below 51%Fe 890.06 51%- ,M0093
+RPT_0118,12,54,58,3496.5,e Fines in Rs per tonne 45%- below 51%Fe 890.06 51%- below 55% Fe 1412.9 1 55%- ,M0093
+RPT_0118,12,58,62,4425.0,%- below 51%Fe 890.06 51%- below 55% Fe 1412.9 1 55%- below 58%Fe 3496.5 0 60%- ,M0093
+RPT_0118,12,56,60,3291.5,51%- below 55% Fe 1412.9 1 55%- below 58%Fe 3496.5 0 60%- below 62%Fe 4425 58%- ,M0093
+RPT_0118,12,61,65,6999.5,62%Fe 4425 58%- below 60%Fe 3291.5 4 Ex-mine Price for CLO in Rs per tonne 62%- ,M0093
+RPT_0123,12,61,65,362.0,"62% below 65% 57 CLO stock in tonnes Belo w 62 % Fe (CLO any size) 12,84 3 62%- ",M0097
+RPT_0123,13,58,62,4650.56,%- below 62% 4540.47 62% below 65% 4734.84 Ex-mine price of CLO in Rs per tonne ,M0097
+RPT_0123,13,61,65,6697.12, Ex-mine price of CLO in Rs per tonne Below 62 % Fe (CLO any size) 4650.56 62%- ,M0097
+RPT_0124,13,51,55,639.431,"erial available at the end of March-2024 58% to below 60% Fe Lumps-15810, Fines ",M0098
+RPT_0124,13,55,58,1268.647," March-2024 58% to below 60% Fe Lumps-15810, Fines 51% to below 55% Fe-639.431, ",M0098
+RPT_0124,13,58,60,15712.9,"e Lumps-15810, Fines 51% to below 55% Fe-639.431, 55% to below 58% Fe-1268.647, ",M0098
+RPT_0124,13,60,62,41754.151,"ow 55% Fe-639.431, 55% to below 58% Fe-1268.647, 58% to below 60% Fe-15712.900, ",M0098
+RPT_0124,13,62,65,13088.528," 58% Fe-1268.647, 58% to below 60% Fe-15712.900, 60% to below 62% Fe-41754.151, ",M0098
+RPT_0124,13,58,62,48963.358,"60% Fe-15712.900, 60% to below 62% Fe-41754.151, 62% to below 65% Fe-13088.528, ",M0098
+RPT_0134,6,55,58,308550.08,patch or grade-wise sorting within lease area - <62% Fe (CLO):440797.98 T Fines ,M0005
+RPT_0134,6,58,60,159436.93,g within lease area - <62% Fe (CLO):440797.98 T Fines 55 - 58% Fe - 308550.08 T ,M0005
+RPT_0134,6,60,62,69629.55,% Fe (CLO):440797.98 T Fines 55 - 58% Fe - 308550.08 T 58 - 60% Fe- 159436.93 T ,M0005
+RPT_0136,17,55,58,2587.82," of Annual return on sale value, Ex. Mine price & production cost Ex-mine price ",M0052
+RPT_0136,17,51,55,957.18,"ue, Ex. Mine price & production cost Ex-mine price 55%Fe to below 58%Fe-2587.82,",M0052
+RPT_0136,17,62,65,4642.73,"on cost Ex-mine price 55%Fe to below 58%Fe-2587.82,51%Fe to below 55%Fe-957.18, ",M0052
+RPT_0137,15,51,55,1905.43,Final Submitted (CLO any size) - 4931.85 Fines ,M0054
+RPT_0138,18,62,65,5681.77,ubmitted 60%-62% Fe fines-4599.73 62%-65% Fe fines:5009.73 65% above Fe-5046.20 ,M0055
+RPT_0142,7,51,55,20004.4,tion & no sub-grade generation Dry Crushing & Screening Production Fines (0-10) ,M0058
+RPT_0142,8,58,60,21180.54,Final Submitted segregating subgrade/mineral rejects from ROM 22329.590 MT ,M0058
+RPT_0142,8,60,62,120790.12,gating subgrade/mineral rejects from ROM 22329.590 MT 58%Fe- 60%Fe 21180.540 MT ,M0058
+RPT_0142,8,62,65,7723.2,ects from ROM 22329.590 MT 58%Fe- 60%Fe 21180.540 MT 60%Fe- 62%Fe 120790.120 MT ,M0058
+RPT_0142,8,62,65,2373.44,20790.120 MT 62%Fe- 65%Fe 7723.200 MT CLO Below 62%Fe (any size) - 63955.660 MT ,M0058
+RPT_0142,8,62,65,1513.05,00 MT CLO Below 62%Fe (any size) - 63955.660 MT 62%Fe- 65%Fe (5-18) 2373.440 MT ,M0058
+RPT_0142,8,58,62,63955.66,%Fe- 60%Fe 21180.540 MT 60%Fe- 62%Fe 120790.120 MT 62%Fe- 65%Fe 7723.200 MT CLO ,M0058
+RPT_0142,14,51,55,20014.67,se area 312000 MT 265756.130 MT Nil No Violatio n Remark: Dispatch Fines (0-10) ,M0058
+RPT_0142,14,55,58,20508.42,l No Violatio n Remark: Dispatch Fines (0-10) 51%Fe- 55%Fe &ndash; 20014.670 MT ,M0058
+RPT_0142,14,58,60,20993.96,ines (0-10) 51%Fe- 55%Fe &ndash; 20014.670 MT 55%Fe- 58%Fe &ndash; 20508.420 MT ,M0058
+RPT_0142,14,60,62,120196.94,0014.670 MT 55%Fe- 58%Fe &ndash; 20508.420 MT 58%Fe- 60%Fe &ndash; 20993.960 MT ,M0058
+RPT_0142,14,62,65,7985.32,508.420 MT 58%Fe- 60%Fe &ndash; 20993.960 MT 60%Fe- 62%Fe &ndash; 120196.940 MT ,M0058
+RPT_0142,14,62,65,2508.38,2%Fe- 65%Fe &ndash; 7985.320 MT CLO Below 62%Fe (any size) &ndash; 72049.980 MT ,M0058
+RPT_0142,14,62,65,1498.46,w 62%Fe (any size) &ndash; 72049.980 MT 62%Fe- 65%Fe (5-18) &ndash; 2508.380 MT ,M0058
+RPT_0142,14,51,55,20004.4,ning Dry Crushing & Screening Nil No Violatio n Remark: Production Fines (0-10) ,M0058
+RPT_0142,14,55,58,22329.59,g Nil No Violatio n Remark: Production Fines (0-10) 51%Fe- 55%Fe - 20004.400 MT ,M0058
+RPT_0142,14,58,60,21180.54,Production Fines (0-10) 51%Fe- 55%Fe - 20004.400 MT 55%Fe- 58%Fe - 22329.590 MT ,M0058
+RPT_0142,14,60,62,120790.12,Fe - 20004.400 MT 55%Fe- 58%Fe - 22329.590 MT 58%Fe- 60%Fe &ndash; 21180.540 MT ,M0058
+RPT_0142,14,62,65,7723.2,329.590 MT 58%Fe- 60%Fe &ndash; 21180.540 MT 60%Fe- 62%Fe &ndash; 120790.120 MT ,M0058
+RPT_0142,14,62,65,2373.44,0 MT 62%Fe- 65%Fe &ndash; 7723.200 MT CLO Below 62%Fe (any size) - 63955.660 MT ,M0058
+RPT_0142,14,62,65,1513.05,O Below 62%Fe (any size) - 63955.660 MT 62%Fe- 65%Fe (5-18) &ndash; 2373.440 MT ,M0058
+RPT_0142,14,58,62,72049.98,.960 MT 60%Fe- 62%Fe &ndash; 120196.940 MT 62%Fe- 65%Fe &ndash; 7985.320 MT CLO ,M0058
+RPT_0142,14,58,62,63955.66,.540 MT 60%Fe- 62%Fe &ndash; 120790.120 MT 62%Fe- 65%Fe &ndash; 7723.200 MT CLO ,M0058
+RPT_0148,17,45,51,3795.0," of Annual return on sale value, Ex. Mine price & production cost Ex Mine Price ",M0069
+RPT_0148,17,51,55,3795.0,"lue, Ex. Mine price & production cost Ex Mine Price 45% to below 51% Fe-3795.00 ",M0069
+RPT_0151,14,55,58,7080.0, Fe Fines-58% to below 60% Fe Fines-60% to below 62% Fe CLO-Below 62% Fe- LUMPS-,M0013
+RPT_0151,14,51,55,344512.62,-60% to below 62% Fe CLO-Below 62% Fe- LUMPS-55% TO below 58% Fe-7080.000 Fines-,M0013
+RPT_0151,14,55,58,23820.0,- LUMPS-55% TO below 58% Fe-7080.000 Fines-51% to below 55% Fe-344512.620 Fines-,M0013
+RPT_0151,14,58,60,10246.38, Fines-51% to below 55% Fe-344512.620 Fines-55% to below 58% Fe-23820.000 Fines-,M0013
+RPT_0151,14,60,62,4000.0,0 Fines-55% to below 58% Fe-23820.000 Fines-58% to below 60% Fe-10246.380 Fines-,M0013
+RPT_0151,14,58,62,128671.31,000 Fines-58% to below 60% Fe-10246.380 Fines-60% to below 62% Fe-4000.000 CLO- ,M0013
+RPT_0155,13,65,67,2000.0,"- 348200 tonnes, 55% to below 58% Fe, 60% to below 62% Fe fines- 503600 tonnes, ",M0016
+RPT_0156,12,55,58,170928.38, Fe (CLO any size): 62% to below 65% Fe (5-18) : 51% to below 55% Fe : 5061.600 ,M0073
+RPT_0156,12,58,60,979050.43,65% Fe (5-18) : 51% to below 55% Fe : 5061.600 55% to below 58% Fe : 170928.380 ,M0073
+RPT_0156,15,51,55,5061.6,"rutiny of Annual return on sale value, Ex. Mine price & production cost Fines : ",M0073
+RPT_0156,15,55,58,170928.38," value, Ex. Mine price & production cost Fines : 51% to below 55% Fe : 5061.600 ",M0073
+RPT_0156,15,58,60,979050.43,on cost Fines : 51% to below 55% Fe : 5061.600 55% to below 58% Fe : 170928.380 ,M0073
+RPT_0156,15,60,62,63426.96, Fe : 5061.600 55% to below 58% Fe : 170928.380 58% to below 60% Fe : 979050.43 ,M0073
+RPT_0156,15,62,65,8266.88,Fe : 170928.380 58% to below 60% Fe : 979050.43 60% to below 62% Fe : 63426.960 ,M0073
+RPT_0157,13,60,62,4590.91,"ual return on sale value, Ex. Mine price & production cost Ex Mine Price Fines: ",M0018
+RPT_0157,13,62,65,5071.36, Mine price & production cost Ex Mine Price Fines: 60% to below 62% Fe- 4590.91 ,M0018
+RPT_0157,14,62,65,5554.61,Final Submitted (CLO any size)- 4592.88 ,M0018
+RPT_0161,15,45,51,1287.0,"iny of Annual return on sale value, Ex. Mine price & production cost Fines: (a) ",M0023
+RPT_0161,15,51,55,2099.0,"ue, Ex. Mine price & production cost Fines: (a) 45% to below 51% Fe-1287.00 (b) ",M0023
+RPT_0161,15,55,58,2699.94,cost Fines: (a) 45% to below 51% Fe-1287.00 (b) 51% to below 55% Fe-2099.00 (c) ,M0023
+RPT_0161,15,58,60,3781.73, Fe-1287.00 (b) 51% to below 55% Fe-2099.00 (c) 55% to below 58% Fe-2699.94 (d) ,M0023
+RPT_0161,15,60,62,4635.0, Fe-2099.00 (c) 55% to below 58% Fe-2699.94 (d) 58% to below 60% Fe-3781.73 (e) ,M0023
+RPT_0161,15,62,65,6836.0,e) 60% to below 62% Fe-4635.00 CLO: (a) Below 62% Fe (CLO any size)-6433.70 (b) ,M0023
+RPT_0161,15,62,65,6647.0,e (CLO any size)-6433.70 (b) 62% to below 65% Fe (5-18 mm size CLO)-6836.00 (c) ,M0023
+RPT_0161,15,65,67,7186.0,18 mm size CLO)-6836.00 (c) 62% to below 65% Fe (10-40 mm size CLO)-6647.00 (d) ,M0023
+RPT_0161,15,58,62,6433.7,699.94 (d) 58% to below 60% Fe-3781.73 (e) 60% to below 62% Fe-4635.00 CLO: (a) ,M0023
+RPT_0161,18,45,51,1287.0,"iny of Annual return on sale value, Ex. Mine price & production cost Fines: (a) ",M0023
+RPT_0161,18,51,55,2099.0,"ue, Ex. Mine price & production cost Fines: (a) 45% to below 51% Fe-1287.00 (b) ",M0023
+RPT_0161,18,55,58,2699.94,cost Fines: (a) 45% to below 51% Fe-1287.00 (b) 51% to below 55% Fe-2099.00 (c) ,M0023
+RPT_0161,18,58,60,3781.73, Fe-1287.00 (b) 51% to below 55% Fe-2099.00 (c) 55% to below 58% Fe-2699.94 (d) ,M0023
+RPT_0161,18,60,62,4635.0, Fe-2099.00 (c) 55% to below 58% Fe-2699.94 (d) 58% to below 60% Fe-3781.73 (e) ,M0023
+RPT_0161,18,62,65,6836.0,e) 60% to below 62% Fe-4635.00 CLO: (a) Below 62% Fe (CLO any size)-6433.70 (b) ,M0023
+RPT_0161,18,62,65,6647.0,e (CLO any size)-6433.70 (b) 62% to below 65% Fe (5-18 mm size CLO)-6836.00 (c) ,M0023
+RPT_0161,18,65,67,7186.0,18 mm size CLO)-6836.00 (c) 62% to below 65% Fe (10-40 mm size CLO)-6647.00 (d) ,M0023
+RPT_0161,18,58,62,6433.7,699.94 (d) 58% to below 60% Fe-3781.73 (e) 60% to below 62% Fe-4635.00 CLO: (a) ,M0023
+RPT_0162,11,55,58,52425.177,Final Submitted Fines 1) ,M0109
+RPT_0162,11,58,60,146267.75,Final Submitted Fines 1) 55% to below 58%Fe- 52425.177 Tonnes 2) ,M0109
+RPT_0162,11,60,62,112976.427,5% to below 58%Fe- 52425.177 Tonnes 2) 58% to below 60%Fe- 146267.750 Tonnes 3) ,M0109
+RPT_0162,11,62,65,70046.364,% to below 60%Fe- 146267.750 Tonnes 3) 60% to below 62%Fe- 112976.427 Tonnes 4) ,M0109
+RPT_0165,17,45,51,4643.0,e & production cost Ex Mine Price Below 25% Mn-3884.09 25% to below 35%-8102.34 ,M0091
+RPT_0165,17,51,55,4468.32,Price Below 25% Mn-3884.09 25% to below 35%-8102.34 45% to below 51% Fe-4643.00 ,M0091
+RPT_0165,17,45,51,1816.37,5% to below 35%-8102.34 45% to below 51% Fe-4643.00 51% to below 55% Fe-4468.32 ,M0091
+RPT_0165,17,51,55,2196.2,to below 51% Fe-4643.00 51% to below 55% Fe-4468.32 45% to below 51% Fe-1816.37 ,M0091
+RPT_0168,16,55,58,3012.5, production cost Lumps 51%- below 55% Fe 1000 Fines 45-51-1225.25 51-55-1861.42 ,M0093
+RPT_0168,16,51,55,1000.0,"iny of Annual return on sale value, Ex. Mine price & production cost Lumps 51%- ",M0093
+RPT_0168,16,58,62,4302.83,w 55% Fe 1000 Fines 45-51-1225.25 51-55-1861.42 55-58%Fe 3012.5 58-60-2462 60%- ,M0093
+RPT_0168,16,61,65,4229.36,-1225.25 51-55-1861.42 55-58%Fe 3012.5 58-60-2462 60%- below 62%Fe 4302.83 62%- ,M0093
+RPT_0168,16,58,62,4707.96,5-58%Fe 3012.5 58-60-2462 60%- below 62%Fe 4302.83 62%- below 65%Fe 4229.36 CLO ,M0093
+RPT_0168,16,61,65,5479.25,2.83 62%- below 65%Fe 4229.36 CLO below 62% Fe-4707.96 62-65(5-18) 5621.57 62%- ,M0093
+RPT_0168,19,55,58,3012.5, production cost Lumps 51%- below 55% Fe 1000 Fines 45-51-1225.25 51-55-1861.42 ,M0093
+RPT_0168,19,51,55,1000.0,"iny of Annual return on sale value, Ex. Mine price & production cost Lumps 51%- ",M0093
+RPT_0168,19,58,62,4302.83,w 55% Fe 1000 Fines 45-51-1225.25 51-55-1861.42 55-58%Fe 3012.5 58-60-2462 60%- ,M0093
+RPT_0168,19,61,65,4229.36,-1225.25 51-55-1861.42 55-58%Fe 3012.5 58-60-2462 60%- below 62%Fe 4302.83 62%- ,M0093
+RPT_0168,19,58,62,4707.96,5-58%Fe 3012.5 58-60-2462 60%- below 62%Fe 4302.83 62%- below 65%Fe 4229.36 CLO ,M0093
+RPT_0168,19,61,65,5479.25,2.83 62%- below 65%Fe 4229.36 CLO below 62% Fe-4707.96 62-65(5-18) 5621.57 62%- ,M0093
+RPT_0169,16,51,55,3200.0,"Nil 6 Scrutiny of Annual return on sale value, Ex. Mine price & production cost ",M0026
+RPT_0169,16,55,58,3154.0,"rn on sale value, Ex. Mine price & production cost 51% to below 55% Fe- 3200.00 ",M0026
+RPT_0169,16,58,60,3976.0,ice & production cost 51% to below 55% Fe- 3200.00 55% to below 58% Fe- 3154.00 ,M0026
+RPT_0169,16,60,62,5888.0, below 55% Fe- 3200.00 55% to below 58% Fe- 3154.00 58% to below 60% Fe-3976.00 ,M0026
+RPT_0169,17,62,65,6508.0,Final Submitted ,M0026
+RPT_0169,17,62,65,6300.0,00 Above figures are for Fines CLO: (a) Below 62% Fe (CLO any size)-4214.00 (b) ,M0026
+RPT_0169,17,62,65,4200.0, Fe (CLO any size)-4214.00 (b) 62% to below 65% Fe (5-18 mm size CLO)-6300. (c) ,M0026
+RPT_0169,17,65,67,6360.0,Final Submitted 62% to below 65% Fe- 6508.00 ,M0026
+RPT_0169,17,58,62,4214.0,w 65% Fe- 6508.00 65% and above Fe-6360.00 Above figures are for Fines CLO: (a) ,M0026
+RPT_0197,13,60,62,4219.84, 51-55 % - 2806 Rs/ton. 55 to 58% - 2392.6 Rs/ton. 58 to 60 % - 3285.43 Rs/ton. ,M0121
+RPT_0197,13,62,65,4582.23,"2.6 Rs/ton. 58 to 60 % - 3285.43 Rs/ton. 60 % to below 62 % Fe: 4219.84 Rs/ton, ",M0121
+RPT_0197,13,60,62,2069.13,"51-55 % - 874.19 Rs/ton. 55 to 58% - 1829 Rs/ton., 58 to 60 % - 2707.65 Rs/ton. ",M0121
+RPT_0197,13,62,65,2677.6,"29 Rs/ton., 58 to 60 % - 2707.65 Rs/ton. 60 % to below 62 % Fe: 2069.13 Rs/ton, ",M0121
+RPT_0198,16,55,58,16000.0,ng Balance- 1575(t) Production: NIL Closing balance- 1575 (t) Production Lumps: ,M0043
+RPT_0198,16,58,60,44000.0,uction: NIL Closing balance- 1575 (t) Production Lumps: 55-58% Fe- 16000.00 (t) ,M0043
+RPT_0198,16,60,62,80000.0,nce- 1575 (t) Production Lumps: 55-58% Fe- 16000.00 (t) 58-60% Fe- 44000.00 (t) ,M0043
+RPT_0198,16,62,65,88400.0, Lumps: 55-58% Fe- 16000.00 (t) 58-60% Fe- 44000.00 (t) 60-62% Fe- 80000.00 (t) ,M0043
+RPT_0198,16,55,58,364000.0, 60-62% Fe- 80000.00 (t) 62-65% Fe- 88400.00 (t) Fines: < 55% Fe- 176000.00 (t) ,M0043
+RPT_0198,16,58,60,16000.0,62-65% Fe- 88400.00 (t) Fines: < 55% Fe- 176000.00 (t) 55-58% Fe- 364000.00 (t) ,M0043
+RPT_0198,16,60,62,208000.0,Fines: < 55% Fe- 176000.00 (t) 55-58% Fe- 364000.00 (t) 58-60% Fe- 16000.00 (t) ,M0043
+RPT_0198,16,62,65,84000.0,0 (t) 55-58% Fe- 364000.00 (t) 58-60% Fe- 16000.00 (t) 60-62% Fe- 208000.00 (t) ,M0043
+RPT_0198,17,55,58,4341.25," Sale Value Lumps -5824.88 Rs/ton, Fines -3513.90 Rs/ ton Ex-mine price Lumps - ",M0043
+RPT_0198,17,58,60,3622.5,"Rs/ton, Fines -3513.90 Rs/ ton Ex-mine price Lumps - 55-58% Fe- 4341.25 Rs/ ton ",M0043
+RPT_0198,17,60,62,4097.19,ton Ex-mine price Lumps - 55-58% Fe- 4341.25 Rs/ ton 58-60% Fe- 3622.50 Rs/ ton ,M0043
+RPT_0198,17,62,65,5091.0,5-58% Fe- 4341.25 Rs/ ton 58-60% Fe- 3622.50 Rs/ ton 60-62% Fe- 4097.19 Rs/ ton ,M0043
+RPT_0198,17,55,58,2505.0,e- 4097.19 Rs/ ton 62-65% Fe- 5091.00 Rs/ ton Fines - < 55% Fe- 1141.00 Rs/ ton ,M0043
+RPT_0198,17,58,60,4100.0,"- 5091.00 Rs/ ton Fines - < 55% Fe- 1141.00 Rs/ ton 55-58% Fe- 2505.00 Rs/ ton, ",M0043
+RPT_0198,17,60,62,4282.76," 55% Fe- 1141.00 Rs/ ton 55-58% Fe- 2505.00 Rs/ ton, 58-60% Fe- 4100.00 Rs/ ton ",M0043
+RPT_0198,17,62,65,3967.5,"-58% Fe- 2505.00 Rs/ ton, 58-60% Fe- 4100.00 Rs/ ton 60-62% Fe- 4282.76 Rs/ ton ",M0043
+RPT_0199,17,55,58,6806.0," both lumps & fines) Cost of Production =Rs.908.13 /ton, Ex- mine price: Lumps: ",M0044
+RPT_0199,17,58,60,6179.0,"f Production =Rs.908.13 /ton, Ex- mine price: Lumps: 55 to 58% Fe- 6806 Rs/ton. ",M0044
+RPT_0199,17,60,62,6370.0,"n, Ex- mine price: Lumps: 55 to 58% Fe- 6806 Rs/ton. 58 to 60% Fe- 6179 Rs/ton. ",M0044
+RPT_0199,17,55,58,2458.0,"% Fe- 6179 Rs/ton. 60 to 62% Fe: 6370 Rs/ton, Fines: Below 55% Fe - 943 Rs/ton. ",M0044
+RPT_0199,17,58,60,3213.0,"Fe: 6370 Rs/ton, Fines: Below 55% Fe - 943 Rs/ton. 55 to 58% Fe - 2458 Rs/ton., ",M0044
+RPT_0199,17,51,55,943.0,"% Fe- 6806 Rs/ton. 58 to 60% Fe- 6179 Rs/ton. 60 to 62% Fe: 6370 Rs/ton, Fines: ",M0044
+RPT_0205,18,62,65,89022777.0,.2986Ton- 55-58% Fe Rs.4095/Ton- 58-60% Fe Rs.4475/Ton- 60-62% Fe Rs.4541/Ton - ,M0126
+RPT_0215,9,50,54,369208.0,"crutinyof Annualreturnonmineralreject generation (Grade&quantity) 369208 tonne, ",M0060
+RPT_0223,15,60,62,3979.0,8527.0 T as reported by party Ex-Mines Price- Lumps: 62%-65%: Rs 6921.00 Fines: ,M0129
+RPT_0226,7,62,65,5365.85, & quantity) 9f Scrutiny of Annual return on ROM stock and/or graded ore Lumps: ,M0016
+RPT_0226,7,60,62,80105.34,tock and/or graded ore Lumps: 62-65%Fe : 5365.850 MT +65%Fe: 3640.340 MT Fines: ,M0016
+RPT_0226,7,62,65,1800.0,Lumps: 62-65%Fe : 5365.850 MT +65%Fe: 3640.340 MT Fines: 60-62%Fe: 80105.340 MT ,M0016
+RPT_0246,5,45,55,850367.0,arry and middle quarryas per last approved document 2990000MT 2139633 T 850367T ,M0088
+RPT_0246,5,45,55,547550.0,reject Mechanized method Top quarry and middle quarry 2981000T 2396450T 547550T ,M0088
+RPT_0247,5,45,55,850367.0,rry and middle quarryas per last approved document 2990000MT 2139633 T 807606 T ,M0088
+RPT_0247,5,45,55,547550.0,t Mechanized method Top quarry and middle quarry 2981000T 2396450T 547550 TONNE ,M0088
+RPT_0250,14,62,65,6548.98,ost: Rs.2741.53 sale value's- 1127576849.00 . Ex. Mine price(Rs. per mt) Lumps: ,M0023
+RPT_0250,14,55,58,1112.9,ps: 62% to 65% Fe- 6548.98 65% Fe& above Fe-7595.00 Fines: Below 55% Fe- 803.43 ,M0023
+RPT_0250,14,58,60,1327.18,.98 65% Fe& above Fe-7595.00 Fines: Below 55% Fe- 803.43 55% to 58% Fe- 1112.90 ,M0023
+RPT_0250,14,60,62,4695.0,595.00 Fines: Below 55% Fe- 803.43 55% to 58% Fe- 1112.90 58%to 60% Fe- 1327.18 ,M0023
+RPT_0250,14,51,55,803.43,price(Rs. per mt) Lumps: 62% to 65% Fe- 6548.98 65% Fe& above Fe-7595.00 Fines: ,M0023

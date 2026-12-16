@@ -1,0 +1,109 @@
+mine_id,mine_name,ibm_mine_code,state,district,latitude,longitude,match_basis,needs_review
+M0001,,30ORI10021,,,,,ibm_code,NO
+M0002,,30ORI08017,,,,,ibm_code,NO
+M0003,,30ORI10013,,,,,ibm_code,NO
+M0004,,30ORI13069,,,,,ibm_code,NO
+M0005,Gorumahisni Iron Ore Block,30ORI10020,,,,,ibm_code,NO
+M0006,,30ORI08027,,,,,ibm_code,NO
+M0007,Joda West Iron & Manganese Mine,,,,,,name_only,YES
+M0008,JURURI IRON ORE MINE,30ORI08122,,,,,ibm_code,NO
+M0009,,30ORI13006,,,,,ibm_code,NO
+M0010,"Katamati Iron Mine , of Tata Steel Limited,",30ORI08035,,,,,ibm_code,NO
+M0011,& Mine code,30ORI08036,,,,,ibm_code,NO
+M0012,"KJST Iron, Manganese & Bauxite mine, of Sri Prabodh Mohanty,",30ORI13005,,,,,ibm_code,NO
+M0013,,30ORI08087,,,,,ibm_code,NO
+M0014,Nayagarh Iron Ore Mine,30ORI08115,,,,,ibm_code,NO
+M0015,,30ORI13016,,,,,ibm_code,NO
+M0016,,30ORI13051,,,,,ibm_code,NO
+M0017,"Raika Iron & Manganese Ore Mine Ore Mine, of Shiv Dutt Sharma, 30ORI08045",30ORI08045,,,,,ibm_code,NO
+M0018,"Roida-C Iron & Manganese Mines, of M/s OMC Ltd. , 30ORI08066",30ORI08066,,,,,ibm_code,NO
+M0019,,30ORI13023,,,,,ibm_code,NO
+M0020,,30ORI13053,,,,,ibm_code,NO
+M0021,"Thakurani Iron Ore Mine, of M/s ArcelorMittal India Pvt.Ltd",30ORI08121,,,,,ibm_code,NO
+M0022,,30BHR27010,,,,,ibm_code,NO
+M0023,,30BHR27017,,,,,ibm_code,NO
+M0024,,30JHK18003,,,,,ibm_code,NO
+M0025,,30JHK18015,,,,,ibm_code,NO
+M0026,Bhomman Iron Ore Mine (ML No. 0014),30KAR07035,,,,,ibm_code,NO
+M0027,Susheelamma Mn ore mine,40KAR07023,,,,,ibm_code,NO
+M0028,"Devadari Iron Ore Mine, ML No. 0006",30KAR03183,,,,,ibm_code,NO
+M0029,Dharmapura  Iron Ore Mine (ML No-2543),30KAR03166,,,,,ibm_code,NO
+M0030,Dharmapuri  Iron Ore Mine (ML No-2160),30KAR03104,,,,,ibm_code,NO
+M0031,Donimalai Iron Ore Mine (ML No 2396),30KAR03011,,,,,ibm_code,NO
+M0032,Iyli Gurunathappa Iron Ore Mine (ML,30KAR03139,,,,,ibm_code,NO
+M0033,Janikunta Iron Ore Mine (ML No. 11),30KAR03191,,,,,ibm_code,NO
+M0034,John iron ore Mine of Shri Ramamurthy,30KAR07015,,,,,ibm_code,NO
+M0035,KK Kaval Iron & Mn ore mine,30KAR07032,,,,,ibm_code,NO
+M0036,Kumaraswamy Iron Ore Mine (ML No. 1111),30KAR03092,,,,,ibm_code,NO
+M0037,"Nandi Iron Ore Mine, ML No. 0005",30KAR03182,,,,,ibm_code,NO
+M0038,Rama Iron Ore Mine,30KAR03185,,,,,ibm_code,NO
+M0039,Ramanamalai Iron Ore Mine. (ML No-2296),30KAR03138,,,,,ibm_code,NO
+M0040,Ramgad Iron Ore Mine/ML No.2547,30KAR03160,,,,,ibm_code,NO
+M0041,Tunga Iron Ore Mine (ML No. 0004),30KAR03181,,,,,ibm_code,NO
+M0042,Bhadra Iron Ore Mine (ML No. 007),30KAR03184,,,,,ibm_code,NO
+M0043,Haddinapade Iron Ore Mine ML No:2516,30KAR03156,,,,,ibm_code,NO
+M0044,HARAGINADONA IORN ORE MINE,30KAR03133,,,,,ibm_code,NO
+M0045,"Ramghad Manganese & Iron Ore Mine, ML No",40KAR03014,,,,,ibm_code,NO
+M0046,Sanjeevarayana Kote Iron Ore Mine (ML No-,30KAR03123,,,,,ibm_code,NO
+M0047,Adaghat Iron Ore Mines,30ORI13067,,,,,ibm_code,NO
+M0048,Bagiaburu Iron Ore Mines,30ORI08001,,,,,ibm_code,NO
+M0049,Baitarani iron ore mine of Sunandan,30ORI08002,,,,,ibm_code,NO
+M0050,Balda Iron Ore Block,30ORI08123,,,,,ibm_code,NO
+M0051,Banspani Iron Ore Mines,30ORI08089,,,,,ibm_code,NO
+M0052,Barsua Iron Mine,,,,,,name_only,YES
+M0053,Bhadrasahi Iron & Managenese Mines,30ORI08083,,,,,ibm_code,NO
+M0054,Bhanjapali Iron Ore Mines,30ORI13043,,,,,ibm_code,NO
+M0055,"Bolani Manganese & Iron Ores Mines, 6.9 Sq.",30ORI08114,,,,,ibm_code,NO
+M0056,"Bolani Ores Mines, 5.1 Sq. Mile Lease",30ORI08013,,,,,ibm_code,NO
+M0057,Daitari Iron Ore Mines,30ORI08015,,,,,ibm_code,NO
+M0058,Dalpahar Iron and Manganese,30ORI08063,,,,,ibm_code,NO
+M0059,Deojhar  Iron Ore Mines,30ORI08069,,,,,ibm_code,NO
+M0060,Dubna-Sakradihi Iron & Manganese Mine,40ORI08010,,,,,ibm_code,NO
+M0061,"Gandhamardan Iron Ore Mine, (Block-A)",30ORI08016,,,,,ibm_code,NO
+M0062,Ghoraburhani Sagasahi Iron Ore Mine,30ORI13071,,,,,ibm_code,NO
+M0063,Guali Iron Ore Mines,30ORI08126,,,,,ibm_code,NO
+M0064,Jajang Iron Ore Block,30ORI08119,,,,,ibm_code,NO
+M0065,Jaribahal Iron Ore Mine,30ORI08120,,,,,ibm_code,NO
+M0066,Jilling Langalotta Iron Ore Mine,30ORI08125,,,,,ibm_code,NO
+M0067,Kalta Iron Mine,,,,,,name_only,YES
+M0068,Khandadhar-Kurmitar Iron ore and Mn-ore,30ORI13009,,,,,ibm_code,NO
+M0069,Khandbandh Iron Ore Mines,30ORI08113,,,,,ibm_code,NO
+M0070,Khondbond Iron and Manganese Mine,30ORI08059,,,,,ibm_code,NO
+M0071,Kolmong Iron & Manganese Ore,40ORI13060,,,,,ibm_code,NO
+M0072,Maharjpur Iron Mine,,,,,,name_only,YES
+M0073,Murgabeda Iron Ore Mines,30ORI08039,,,,,ibm_code,NO
+M0074,NAIBAGA & KATUPALLI IRON & MANGANESE,30ORI08106,,,,,ibm_code,NO
+M0075,,30ORI10012,,,,,ibm_code,NO
+M0076,Narayanposhi Iron and Manganese Mines,30ORI13068,,,,,ibm_code,NO
+M0077,Neelachal Iron Ore Mine,30ORI13070,,,,,ibm_code,NO
+M0078,Nuagoan Iron & Manganese Mine,,,,,,name_only,YES
+M0079,Nuagaon Iron Ore Mines,30ORI08118,,,,,ibm_code,NO
+M0080,Oraghat Iron Mines,,,,,,name_only,YES
+M0081,Raikela & Tantra Iron Mines,30ORI13035,,,,,ibm_code,NO
+M0082,Raikela Iron Ore Mines,30ORI13019,,,,,ibm_code,NO
+M0083,Raikela Iron Ore Mines of M/s Geetarani,30ORI13034,,,,,ibm_code,NO
+M0084,Roida II Iron Ore Mines,30ORI08124,,,,,ibm_code,NO
+M0085,Sanindpur Iron & Mn. Mine,30ORI13024,,,,,ibm_code,NO
+M0086,Siljora Kalimati Iron and Manganese Ore,40ORI08061,,,,,ibm_code,NO
+M0087,Sirkagutu Iron & Manganese Mine,30ORI08117,,,,,ibm_code,NO
+M0088,Taldih Iron Mine,,,,,,name_only,YES
+M0089,Tantra Iron Ore Mines,30ORI13025,,,,,ibm_code,NO
+M0090,"Tiringpahar Iron and Manganese Mine,",40ORI08033,,,,,ibm_code,NO
+M0091,TIRINGPAHAR IRON ORE MINES,30ORI08098,,,,,ibm_code,NO
+M0092,Tantra Raikela Bandhal (TRB) Iron Ore Mine,30ORI13028,,,,,ibm_code,NO
+M0093,Unchabali Iron & Mn. Mines,30ORI08100,,,,,ibm_code,NO
+M0094,"Agent with Address, phone email,",40JHK18002,,,,,ibm_code,NO
+M0095,"Agent with Address, phone email, fax",30BHR27016,,,,,ibm_code,NO
+M0096,"Agent with Address, phone",30BHR27018,,,,,ibm_code,NO
+M0097,Noamundi Iron Mine,30BHR27024,,,,,ibm_code,NO
+M0098,Agent with,30JHK18012,,,,,ibm_code,NO
+M0099,BARSUA 30ORI13001,30ORI13001,,,,,ibm_code,NO
+M0100,BELKUNDI,30ORI08009,,,,,ibm_code,NO
+M0101,30ORI373004,,,,,,name_only,YES
+M0102,DALPAHAR (4.84H),30ORI08104,,,,,ibm_code,NO
+M0103,Nil,,,,,,name_only,YES
+M0104,Jhumka Pathiriposhi West Iron Ore Block,,,,,,name_only,YES
+M0105,40ORI08019,40ORI08019,,,,,ibm_code,NO
+M0106,Orahuri Manganese and Iron Block,,,,,,name_only,YES
+M0107,30ORI361005,,,,,,name_only,YES
+M0108,TOPAILORE,30JHK18007,,,,,ibm_code,NO
