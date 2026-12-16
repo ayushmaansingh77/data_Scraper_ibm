@@ -88,11 +88,11 @@
   "modelling_eligible_obs": 40,
   "modelling_eligible_mines": 27,
   "plots": [
-    "outputs\\eda\\01_reject_share_distribution.png",
-    "outputs\\eda\\02_reject_share_by_state.png",
-    "outputs\\eda\\03_label_availability_by_year.png",
-    "outputs\\eda\\04_mine_coverage_funnel.png",
-    "outputs\\eda\\05_quantity_reconciliation.png",
-    "outputs\\eda\\06_spatial_distribution.png"
+    "ibm_mine_data\\outputs\\eda\\01_reject_share_distribution.png",
+    "ibm_mine_data\\outputs\\eda\\02_reject_share_by_state.png",
+    "ibm_mine_data\\outputs\\eda\\03_label_availability_by_year.png",
+    "ibm_mine_data\\outputs\\eda\\04_mine_coverage_funnel.png",
+    "ibm_mine_data\\outputs\\eda\\05_quantity_reconciliation.png",
+    "ibm_mine_data\\outputs\\eda\\06_spatial_distribution.png"
   ]
 }

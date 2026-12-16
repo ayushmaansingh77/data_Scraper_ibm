@@ -22,7 +22,7 @@ def hav_km(a1, o1, a2, o2):
     a = math.sin(math.radians(a2 - a1) / 2) ** 2 + math.cos(math.radians(a1)) * math.cos(math.radians(a2)) * math.sin(math.radians(o2 - o1) / 2) ** 2
     return 2 * R * math.asin(math.sqrt(a))
 
-df = pd.read_csv("data/outputs/labels_audited.csv", dtype={"mine_id": str, "report_id": str})
+df = pd.read_csv("ibm_mine_data/outputs/labels_audited.csv", dtype={"mine_id": str, "report_id": str})
 loc = df[df["latitude"].notna() & df["longitude"].notna()].copy()
 
 # 1. Multi-year spread per mine_id
@@ -67,7 +67,7 @@ cols = [
     "coordinate_validation_status", "multi_year_spread_km", "in_state_belt_bbox",
     "dms_utm_dist_km", "nearby_mine_flag", "modelling_eligible", "report_id"
 ]
-loc[cols].to_csv("data/outputs/coordinate_verification.csv", index=False)
+loc[cols].to_csv("ibm_mine_data/outputs/coordinate_verification.csv", index=False)
 
 print(f"Located rows: {len(loc)} / {len(df)} | Unique located mines: {loc.mine_id.nunique()}")
 print("in_state_belt_bbox=False:", int((~loc["in_state_belt_bbox"]).sum()))
@@ -84,4 +84,4 @@ for p in close_pairs:
     print(" ", p)
 
 print("\nMax multi-year spread across remaining mines (km):", round(loc[loc["multi_year_spread_km"] <= 5.0]["multi_year_spread_km"].max(), 3))
-print("Saved: data/outputs/coordinate_verification.csv")
+print("Saved: ibm_mine_data/outputs/coordinate_verification.csv")

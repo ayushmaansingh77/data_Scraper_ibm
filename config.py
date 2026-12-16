@@ -1,7 +1,7 @@
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-DATA = ROOT / "data"
+DATA = ROOT / "ibm_mine_data"
 PDF_DIR = DATA / "pdfs"
 REGISTRY = DATA / "mine_registry.csv"        # everything scraped, with reasons
 IRON_REGISTRY = DATA / "iron_registry.csv"   # iron ore MCDR rows only
@@ -29,10 +29,10 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (academic research project)"}
 DELAY_SEC = 1.5
 
 _BASE = Path(__file__).resolve().parent
-TEXT_DIR     = _BASE / "data" / "raw" / "extracted_text"
-SECTION_DIR  = _BASE / "data" / "raw" / "extracted_sections"
-PROCESSED    = _BASE / "data" / "processed"
-FINAL        = _BASE / "data" / "final"
+TEXT_DIR     = _BASE / "ibm_mine_data" / "raw" / "extracted_text"
+SECTION_DIR  = _BASE / "ibm_mine_data" / "raw" / "extracted_sections"
+PROCESSED    = _BASE / "ibm_mine_data" / "processed"
+FINAL        = _BASE / "ibm_mine_data" / "final"
 
 IDS_CSV              = PROCESSED / "report_ids.csv"
 TRIAGE2_CSV          = PROCESSED / "pdf_triage_v2.csv"

@@ -88,10 +88,10 @@ def make_plot(sub: pd.DataFrame, q33: float, q67: float, eda_dir: Path) -> str:
 
 def main():
     ap = argparse.ArgumentParser(description="Create tercile ore-quality classes from audited reject_share.")
-    ap.add_argument("--input", default="data/outputs/module_c_labels.csv")
-    ap.add_argument("--output", default="data/outputs/module_c_labels_with_classes.csv")
-    ap.add_argument("--output-summary", default="data/outputs/eda/quality_classes_summary.json")
-    ap.add_argument("--eda-dir", default="data/outputs/eda")
+    ap.add_argument("--input", default="ibm_mine_data/outputs/module_c_labels.csv")
+    ap.add_argument("--output", default="ibm_mine_data/outputs/module_c_labels_with_classes.csv")
+    ap.add_argument("--output-summary", default="ibm_mine_data/outputs/eda/quality_classes_summary.json")
+    ap.add_argument("--eda-dir", default="ibm_mine_data/outputs/eda")
     ap.add_argument("--eligible-only", action="store_true",
                     help="Compute terciles only on satellite+label modelling_eligible rows instead of all label-verified rows.")
     args = ap.parse_args()

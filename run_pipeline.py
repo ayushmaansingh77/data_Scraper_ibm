@@ -43,7 +43,7 @@ def main():
     ]:
         run([py, script])
 
-    print("\nPipeline complete -> data/final/labels_v1.csv")
+    print("\nPipeline complete -> ibm_mine_data/final/labels_v1.csv")
 
 if __name__ == "__main__":
     main()

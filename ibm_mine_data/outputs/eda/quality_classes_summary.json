@@ -72,5 +72,5 @@
       "Medium": 17
     }
   },
-  "plot": "outputs\\eda\\07_tercile_class_distribution.png"
+  "plot": "ibm_mine_data\\outputs\\eda\\07_tercile_class_distribution.png"
 }

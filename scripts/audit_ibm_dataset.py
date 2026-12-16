@@ -490,14 +490,14 @@ def make_eda_plots(audited: pd.DataFrame, eda_dir: Path) -> list[str]:
 
 def main():
     ap = argparse.ArgumentParser(description="Audit IBM Iron Ore dataset and build Module C label tables.")
-    ap.add_argument("--input", default="data/final/labels_v1.csv")
-    ap.add_argument("--class-quantities", default="data/processed/section7_class_quantities.csv")
-    ap.add_argument("--mine-registry", default="data/processed/mine_registry.csv")
-    ap.add_argument("--output-audited", default="data/outputs/labels_audited.csv")
-    ap.add_argument("--output-module-c", default="data/outputs/module_c_labels.csv")
-    ap.add_argument("--output-identity-review", default="data/outputs/mine_identity_review.csv")
-    ap.add_argument("--output-metrics", default="data/outputs/audit_metrics.json")
-    ap.add_argument("--eda-dir", default="data/outputs/eda")
+    ap.add_argument("--input", default="ibm_mine_data/final/labels_v1.csv")
+    ap.add_argument("--class-quantities", default="ibm_mine_data/processed/section7_class_quantities.csv")
+    ap.add_argument("--mine-registry", default="ibm_mine_data/processed/mine_registry.csv")
+    ap.add_argument("--output-audited", default="ibm_mine_data/outputs/labels_audited.csv")
+    ap.add_argument("--output-module-c", default="ibm_mine_data/outputs/module_c_labels.csv")
+    ap.add_argument("--output-identity-review", default="ibm_mine_data/outputs/mine_identity_review.csv")
+    ap.add_argument("--output-metrics", default="ibm_mine_data/outputs/audit_metrics.json")
+    ap.add_argument("--eda-dir", default="ibm_mine_data/outputs/eda")
     args = ap.parse_args()
 
     in_path = Path(args.input)

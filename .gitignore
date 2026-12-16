@@ -1,8 +1,8 @@
 # Large / regenerable raw data (keep folder names via .gitkeep, ignore contents)
-data/pdfs/*
-!data/pdfs/.gitkeep
-data/raw/*
-!data/raw/.gitkeep
+ibm_mine_data/pdfs/*
+!ibm_mine_data/pdfs/.gitkeep
+ibm_mine_data/raw/*
+!ibm_mine_data/raw/.gitkeep
 
 # Python / environment / scratch
 venv/
